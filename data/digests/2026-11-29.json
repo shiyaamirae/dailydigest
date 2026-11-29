@@ -1,0 +1,67 @@
+{
+  "date": "2026-11-29",
+  "beats": {
+    "AI": [
+      {
+        "title": "AI News Today, November 29: Top Stories | AI Weekly",
+        "source": "aiweekly.co",
+        "url": "https://aiweekly.co/ai-news-today",
+        "what": "AI Weekly reports malicious GGUF model downloads on Hugging Face hit 2,428.",
+        "why": "Security threats in open-weight models directly impact supply chain safety for builders.",
+        "impact": "Audit your model sources"
+      },
+      {
+        "title": "Microsoft warns of AI-powered \u2018attack factories\u2019 as vulnerability rep\u2026",
+        "source": "ynetnews.com",
+        "url": "https://www.ynetnews.com/tech-and-digital/article/rjmig900yxg",
+        "what": "Microsoft warns of AI-powered attack factories as vulnerability reports surge ninefold.",
+        "why": "Automated offensive security tools are scaling rapidly, changing threat vectors for builders.",
+        "impact": "Harden your agent security"
+      },
+      {
+        "title": "Tech outages are only the beginning. AI will bring more disruptions |\u2026",
+        "source": "ekathimerini.com",
+        "url": "https://www.ekathimerini.com/nytimes/1322886/tech-outages-are-only-the-beginning-ai-will-bring-more-disruptions",
+        "what": "Senators warn that AI is rapidly increasing the ability to discover and exploit software weaknesses.",
+        "why": "Software vulnerability discovery is accelerating beyond traditional defensive patching speeds.",
+        "impact": "Prioritize robust code sanitization"
+      }
+    ],
+    "Design": [
+      {
+        "title": "What working with AI is doing to us",
+        "source": "UX Collective",
+        "url": "https://uxdesign.cc/what-working-with-ai-is-doing-to-us-c0df05190b66?source=rss----138adf9c44c---4",
+        "what": "UX Collective published essays exploring how AI is fundamentally changing the daily work and processes of product designers.",
+        "why": "It offers frontline perspectives on adapting design workflows to AI-native paradigms.",
+        "impact": "Refines solo design processes."
+      }
+    ],
+    "Voice AI": [
+      {
+        "title": "New open-weight voice model - Haru-4B \ud83d\udc47\ud83c\udffc We see new open-weight LLMs\u2026",
+        "source": "threads.com",
+        "url": "https://www.threads.com/@rami.krispin.ds/post/DgTTnUcDKcT/video-new-open-weight-voice-model-haru-b-we-see-new-open-weight-ll-ms-released-daily",
+        "what": "Higurashi released Haru-4B, a fully open-weight multilingual voice model.",
+        "why": "Open-weight voice models are rare and give builders direct control over voice pipelines.",
+        "impact": "Test and integrate new open voice architectures."
+      },
+      {
+        "title": "Syl: Bolna\u2019s Speech-to-Text (ASR) Model for Phone Calls | Bolna",
+        "source": "bolna.ai",
+        "url": "https://www.bolna.ai/syl",
+        "what": "Bolna launched Syl, an ASR model optimized specifically for short phone call replies.",
+        "why": "It solves high-accuracy parsing for single-word responses in telephony agents.",
+        "impact": "Upgrade telephony agent accuracy for edge interactions."
+      },
+      {
+        "title": "\ud83c\udf99\ufe0f Indian AI startup Sarvam AI has launched Sarvam Dictate, a speech-\u2026",
+        "source": "instagram.com",
+        "url": "https://www.instagram.com/p/DgJ8xYvu_DC",
+        "what": "Sarvam AI launched Sarvam Dictate for English and 22 Indian languages.",
+        "why": "Expands robust multilingual speech-to-text capabilities for regional markets.",
+        "impact": "Add low-latency multi-language STT to agent builds."
+      }
+    ]
+  }
+}
