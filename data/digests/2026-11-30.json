@@ -1,0 +1,83 @@
+{
+  "date": "2026-11-30",
+  "beats": {
+    "AI": [
+      {
+        "title": "Macro Sift on Facebook: \"DAILY AI BRIEF \ud83d\udcf0 Sun, Nov 29 Google walked b\u2026",
+        "source": "facebook.com",
+        "url": "https://www.facebook.com/100092363632009/videos/daily-ai-brief-sun-nov-29google-walked-back-the-antigravity-ban-scare-openai-cou/3138823656457014",
+        "what": "DeepMind revealed recursive self-improvement drove Gemini's recent performance jumps and faster release cycles.",
+        "why": "It signals a shift in development velocity that will drastically shorten the feature lifecycles of frontier models.",
+        "impact": "Expect faster model updates and new baseline capabilities."
+      },
+      {
+        "title": "AI Agents Solve 2600 Open Math Problems in Days on New Platform",
+        "source": "x.com",
+        "url": "https://x.com/i/trending/2127126757987750125",
+        "what": "AI agents solved 2,600 open math problems in days using a new evaluation platform with tens of thousands of proof attempts.",
+        "why": "It demonstrates a massive leap in agentic reasoning and autonomous problem-solving loops.",
+        "impact": "New patterns for long-horizon agent reasoning."
+      },
+      {
+        "title": "Fetch AI news from RSS feeds Collect tech updates from RSS feeds Disc\u2026",
+        "source": "instagram.com",
+        "url": "https://www.instagram.com/reel/DgVY7bvMx5l",
+        "what": "An automated workflow collects AI news from Hacker News via RSS, summarizes it with Gemini, and emails top stories.",
+        "why": "It is a clean, practical blueprint for combining serverless scripts with LLM summarization.",
+        "impact": "Directly usable architecture for automated curations."
+      }
+    ],
+    "Design": [
+      {
+        "title": "Anthropic Just Killed AI Agents",
+        "source": "UX Planet",
+        "url": "https://uxplanet.org/anthropic-just-killed-ai-agents-becf2631dce8?source=rss----819cc2aaeee0---4",
+        "what": "An article on UX Planet argues that developers should build skills rather than full autonomous agents.",
+        "why": "It shifts the architectural paradigm for building AI systems toward modular capabilities.",
+        "impact": "Changes how you structure your voice agent features."
+      },
+      {
+        "title": "What AI is doing to us, How to write skills, Are we building better t\u2026",
+        "source": "UX Collective",
+        "url": "https://uxdesign.cc/what-ai-is-doing-to-us-how-to-write-skills-are-we-building-better-things-4b1cafb424e8?source=rss----138adf9c44c---4",
+        "what": "UX Collective published a weekly roundup focusing on how AI is changing designer workflows.",
+        "why": "Provides practical insights from practitioners actively building with AI tools right now.",
+        "impact": "Informs your solo PM and design workflow."
+      },
+      {
+        "title": "Shut up and drive",
+        "source": "UX Collective",
+        "url": "https://uxdesign.cc/shut-up-and-drive-fa07c4318051?source=rss----138adf9c44c---4",
+        "what": "An analysis in UX Collective examines the safety and usability issues of conversational AI in cars.",
+        "why": "Highlights crucial UX and safety pitfalls when designing voice-first interfaces in real-world contexts.",
+        "impact": "Guides best practices for designing voice agent interactions."
+      }
+    ],
+    "Voice AI": [
+      {
+        "title": "Innovaccer adds Grok Voice to patient calls, leaving clinical decisio\u2026",
+        "source": "superpowerdaily.com",
+        "url": "https://superpowerdaily.com/posts/innovaccer-adds-grok-voice-to-patient-calls-leaving-clinical-decisions-to-people",
+        "what": "Innovaccer integrated Grok Voice into patient calls with sub-second response times.",
+        "why": "Shows real-world deployment patterns for ultra-low latency voice agents in healthcare.",
+        "impact": "Informs low-latency UX design"
+      },
+      {
+        "title": "Skillzy AI Marketplace on Instagram: \"The human sounded better. The A\u2026",
+        "source": "instagram.com",
+        "url": "https://www.instagram.com/p/DgVmHHwFHa7",
+        "what": "Voice Arena launched Jarvis Bench, testing voice agents on real booking tasks.",
+        "why": "Provides benchmark data comparing human and AI task completion and naturalness.",
+        "impact": "Useful evaluation benchmark"
+      },
+      {
+        "title": "Sky News launches AI-powered conversational search",
+        "source": "broadbandtvnews.com",
+        "url": "https://www.broadbandtvnews.com/2026/11/30/sky-news-launches-ai-powered-conversational-search",
+        "what": "Sky News launched an AI-powered conversational search feature for news discovery.",
+        "why": "Demonstrates practical integration of conversational UI into high-traffic media apps.",
+        "impact": "New conversational UX pattern"
+      }
+    ]
+  }
+}
