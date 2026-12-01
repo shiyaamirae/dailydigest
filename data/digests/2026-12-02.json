@@ -1,0 +1,75 @@
+{
+  "date": "2026-12-02",
+  "beats": {
+    "AI": [
+      {
+        "title": "How Google DeepMind Post-Trains Gemini 4 \u2014 Melvin Johnson & Omar Sans\u2026",
+        "source": "Latent Space",
+        "url": "https://latent.space/p/how_google_deepmind_post-trains_gemini_4_melvin_johnson_omar_sanseviero/",
+        "what": "Google DeepMind researchers explain how Gemini 4 is post-trained for real engineering work.",
+        "why": "It offers direct architectural and training insights for building advanced agentic systems.",
+        "impact": "Improves agent engineering patterns"
+      },
+      {
+        "title": "Accurate scientific data curation and citation verification with Goog\u2026",
+        "source": "Google DeepMind",
+        "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+        "what": "Google Antigravity launches Scientific Literature customizations for datasets and citations.",
+        "why": "It automates reliable data curation from complex documents for specialized applications.",
+        "impact": "Enhances automated data pipelines"
+      },
+      {
+        "title": "[AINews] Situational Awareness: 2 years in to \"The Decade Ahead\"",
+        "source": "Latent Space",
+        "url": "https://latent.space/p/ainews-situational-awareness-2-years-in-to-the-decade-ahead/",
+        "what": "Latent Space analyzes Situational Awareness two years into the decade ahead.",
+        "why": "It highlights expected acceleration vectors and market trajectories for builders.",
+        "impact": "Informs product roadmap planning"
+      }
+    ],
+    "Design": [
+      {
+        "title": "How to Turn Claude Code Into a Design God",
+        "source": "UX Planet",
+        "url": "https://uxplanet.org/how-to-turn-claude-code-into-a-design-god-288c6b3d1da7?source=rss----819cc2aaeee0---4",
+        "what": "An article on transforming Claude Code to generate memorable designs instead of generic AI slop.",
+        "why": "It gives you direct tactical prompts and methods to level up AI-driven UI design outputs.",
+        "impact": "Improves your AI-built frontend quality."
+      },
+      {
+        "title": "Do AI models design apps that look native?",
+        "source": "UX Collective",
+        "url": "https://uxdesign.cc/do-ai-models-design-apps-that-look-native-321a88574a6a?source=rss----138adf9c44c---4",
+        "what": "A study testing how six AI models design native apps and why they lag behind current guidelines.",
+        "why": "It highlights current blind spots in AI UI generation regarding modern design paradigms.",
+        "impact": "Helps avoid outdated UI patterns in your voice agent app."
+      },
+      {
+        "title": "When GenAIs color brew for color deficiency",
+        "source": "UX Collective",
+        "url": "https://uxdesign.cc/when-genais-color-brew-for-color-deficiency-726146d4dbb6?source=rss----138adf9c44c---4",
+        "what": "An exploration of how Generative AI tools utilize the ColorBrewer system for color deficiency.",
+        "why": "Understanding baseline color choices in AI tools ensures your product interfaces remain accessible.",
+        "impact": "Guides accessible color choices in your UI."
+      }
+    ],
+    "Voice AI": [
+      {
+        "title": "Nida | LinkedIn",
+        "source": "linkedin.com",
+        "url": "https://www.linkedin.com/products/birbalai-ai-company-nida",
+        "what": "Nida launched an AI voice receptionist supporting Emirati Arabic, Modern Standard Arabic, and English code-switching.",
+        "why": "It demonstrates robust real-time multi-language and mid-sentence code-switching for customer service voice agents.",
+        "impact": "Informs bilingual agent design patterns"
+      },
+      {
+        "title": "Serve Robotics, NVIDIA, T-Mobile, and Nokia Demonstrate Real-Time Con\u2026",
+        "source": "investors.serverobotics.com",
+        "url": "https://investors.serverobotics.com/news-releases/news-release-details/serve-robotics-nvidia-t-mobile-and-nokia-demonstrate-real-time",
+        "what": "Serve Robotics demonstrated real-time conversational AI on NVIDIA Cosmos 3 and 5G AI-RAN infrastructure.",
+        "why": "It showcases ultra-low latency edge voice deployment models using cutting-edge physical AI infrastructure.",
+        "impact": "Explores edge voice infrastructure options"
+      }
+    ]
+  }
+}
