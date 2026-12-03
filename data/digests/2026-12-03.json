@@ -1,0 +1,83 @@
+{
+  "date": "2026-12-03",
+  "beats": {
+    "AI": [
+      {
+        "title": "How Leave a Nest\u2019s CIO caught an outdated slide with his dot",
+        "source": "OpenAI",
+        "url": "https://openai.com/business/customer-stories/leave-a-nest",
+        "what": "OpenAI highlighted a case study on how a custom Slack assistant handles daily IT workflows.",
+        "why": "It shows real-world internal tool adoption patterns for conversational agents.",
+        "impact": "Informs conversational UX and workflow agent design."
+      },
+      {
+        "title": "\ud83d\udd2c Why LLMs May Get the Scientific Method Before They Get Biology \u2014 Sr\u2026",
+        "source": "Latent Space",
+        "url": "https://latent.space/p/why_llms_may_get_the_scientific_method_before_they_get_biology_sri_kosuri_octant/",
+        "what": "Latent Space podcast discussed LLMs selecting experiments in biology before full cellular modeling.",
+        "why": "Explores how LLMs can drive experimental loops without exhaustive foundational understanding.",
+        "impact": "New mental models for agent-driven decision pipelines."
+      },
+      {
+        "title": "From Self-Correction to Self-Evolution: Agentic Test-Time Learning fo\u2026",
+        "source": "arXiv",
+        "url": "https://arxiv.org/abs/2612.03069v1",
+        "what": "Researchers proposed SC2SE to accumulate self-correction experience as reusable reasoning skills.",
+        "why": "Advances test-time learning and reasoning capabilities for multi-step agent tasks.",
+        "impact": "Techniques to improve your agent's reliability and multi-step execution."
+      }
+    ],
+    "Design": [
+      {
+        "title": "STOP Doing These Things When Working With Claude Code",
+        "source": "UX Planet",
+        "url": "https://uxplanet.org/stop-doing-these-things-when-working-with-claude-code-6f76ed460db4?source=rss----819cc2aaeee0---4",
+        "what": "UX Planet published a guide on outdated practices when working with Claude Code.",
+        "why": "It helps solo AI builders optimize their daily workflow and avoid redundant prompts.",
+        "impact": "Refine prompt engineering for faster solo coding."
+      },
+      {
+        "title": "Claude Apps: The NEW Must-Try Claude Feature",
+        "source": "UX Planet",
+        "url": "https://uxplanet.org/claude-apps-the-new-must-try-claude-feature-cb3be1fd6ed0?source=rss----819cc2aaeee0---4",
+        "what": "UX Planet highlighted new Claude Apps featuring buzzworthy capabilities for builders.",
+        "why": "New native app integrations offer immediate opportunities to test advanced interfaces.",
+        "impact": "Test new interface patterns in active builds."
+      },
+      {
+        "title": "The designer you can\u2019t afford to cut",
+        "source": "UX Collective",
+        "url": "https://uxdesign.cc/the-designer-you-cant-afford-to-cut-fee56bbb4beb?source=rss----138adf9c44c---4",
+        "what": "UX Collective explored the compressed role of designers who must analyze and ship fast.",
+        "why": "It speaks directly to the solo AI builder managing PM, design, and dev simultaneously.",
+        "impact": "Validate unified solo builder workflows."
+      }
+    ],
+    "Voice AI": [
+      {
+        "title": "Google unveils Gemini 4 Live and Live Translate, undercutting ElevenL\u2026",
+        "source": "venturebeat.com",
+        "url": "https://venturebeat.com/technology/google-unveils-gemini-4-live-and-live-translate-undercutting-elevenlabs-and-flagship-openai-voice-models-by-3x",
+        "what": "Google released Gemini 4 Live with native multimodal streaming and stateful WebSockets.",
+        "why": "It undercuts existing pricing significantly and removes audio-text cascade latency.",
+        "impact": "Test out lower-latency real-time voice agent builds."
+      },
+      {
+        "title": "Aaliya on X: \"Wait... generating 100 hours of AI speech now costs les\u2026",
+        "source": "x.com",
+        "url": "https://x.com/aaliya_va/status/2128179176905523267",
+        "what": "Fish Audio launched S3 Pro and Transcribe Stream 2 for fast, expressive speech generation.",
+        "why": "It drops enterprise voice generation costs below $100 per 100 hours while improving quality.",
+        "impact": "Evaluate for cost-effective TTS in agent applications."
+      },
+      {
+        "title": "Gemini 4 Live & Gemini 4 Live Translate: Real-time AI",
+        "source": "blog.google",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate",
+        "what": "Google rolled out Gemini 4 Live Translate and multimodal output in Search Live.",
+        "why": "Enables glanceable visual responses generated in real-time alongside audio.",
+        "impact": "Incorporate multimodal visuals into voice UI designs."
+      }
+    ]
+  }
+}
