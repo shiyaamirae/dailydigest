@@ -1,0 +1,86 @@
+{
+  "date": "2026-12-04",
+  "beats": {
+    "AI": [
+      {
+        "title": "TurnMaster: A Synthetic Spoken Dialogue Benchmark for Voicebot End-Of\u2026",
+        "source": "arXiv",
+        "url": "https://arxiv.org/abs/2612.05554v1",
+        "what": "TurnMaster is a new large-scale synthetic spoken dialogue benchmark for voicebot end-of-turn detection.",
+        "why": "It provides the temporal control and task structure needed to build responsive voice agents.",
+        "impact": "Directly improves voice agent turn-taking logic"
+      },
+      {
+        "title": "HarnessTax: How Much Does the Harness Matter for Coding Agents?",
+        "source": "arXiv",
+        "url": "https://arxiv.org/abs/2612.05657v1",
+        "what": "Researchers published the first systematic study measuring how production coding-agent harnesses affect cost and success.",
+        "why": "Harness architecture heavily dictates agent performance, but its components remain poorly understood.",
+        "impact": "Optimizes your agent development harness design"
+      },
+      {
+        "title": "Drift Monitor: Calling a Smarter Model Only When a Cheaper Agent Drif\u2026",
+        "source": "arXiv",
+        "url": "https://arxiv.org/abs/2612.06122v1",
+        "what": "Drift Monitor fine-tunes a small open model to call a smarter model only when a cheap agent drifts.",
+        "why": "It reduces inference costs for multi-step agent workflows without sacrificing reliability.",
+        "impact": "Cuts API costs in multi-step voice agent loops"
+      }
+    ],
+    "Design": [
+      {
+        "title": "Claude Agents 2.0: How to Build the NEW Generation of AI Agents",
+        "source": "UX Planet",
+        "url": "https://uxplanet.org/claude-agents-2-0-how-to-build-the-new-generation-of-ai-agents-a037251e74b5?source=rss----819cc2aaeee0---4",
+        "what": "Claude Agents 2.0 introduces new methods for building autonomous AI agents for complex tasks.",
+        "why": "It directly updates how you build and structure next-generation AI agents for products.",
+        "impact": "Upgrade your agent architecture patterns"
+      },
+      {
+        "title": "We trust AI now. We just want someone to blame when it\u2019s wrong.",
+        "source": "UX Collective",
+        "url": "https://uxdesign.cc/we-trust-ai-now-we-just-want-someone-to-blame-when-its-wrong-862ee52597a8?source=rss----138adf9c44c---4",
+        "what": "A 2025 study explores human trust in AI and why users still demand accountable human oversight.",
+        "why": "It highlights crucial UX trust boundaries for building autonomous product loops.",
+        "impact": "Refine error handling and blame placement"
+      },
+      {
+        "title": "Hope lies where autocracies fail",
+        "source": "UX Collective",
+        "url": "https://uxdesign.cc/hope-lies-where-autocracies-fail-13e7c0fd370b?source=rss----138adf9c44c---4",
+        "what": "An essay examines whether design systems can serve as adaptable glue for LLMs at the grass-roots level.",
+        "why": "It connects systems design thinking with practical LLM integration strategies.",
+        "impact": "Rethink design systems for LLM apps"
+      }
+    ],
+    "Voice AI": [
+      {
+        "title": "Google unveils Gemini 4 Live and Live Translate, undercutting ElevenL\u2026",
+        "source": "venturebeat.com",
+        "url": "https://venturebeat.com/technology/google-unveils-gemini-4-live-and-live-translate-undercutting-elevenlabs-and-flagship-openai-voice-models-by-3x",
+        "what": "Google released Gemini 4 Live with native multimodal streaming and stateful WebSockets.",
+        "why": "It undercuts existing pricing significantly and removes audio-text cascade latency.",
+        "impact": "Test out lower-latency real-time voice agent builds."
+      },
+      {
+        "title": "Aaliya on X: \"Wait... generating 100 hours of AI speech now costs les\u2026",
+        "source": "x.com",
+        "url": "https://x.com/aaliya_va/status/2128179176905523267",
+        "what": "Fish Audio launched S3 Pro and Transcribe Stream 2 for fast, expressive speech generation.",
+        "why": "It drops enterprise voice generation costs below $100 per 100 hours while improving quality.",
+        "impact": "Evaluate for cost-effective TTS in agent applications."
+      },
+      {
+        "title": "Gemini 4 Live & Gemini 4 Live Translate: Real-time AI",
+        "source": "blog.google",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate",
+        "what": "Google rolled out Gemini 4 Live Translate and multimodal output in Search Live.",
+        "why": "Enables glanceable visual responses generated in real-time alongside audio.",
+        "impact": "Incorporate multimodal visuals into voice UI designs."
+      }
+    ]
+  },
+  "carried_over": {
+    "Voice AI": "2026-12-03"
+  }
+}
