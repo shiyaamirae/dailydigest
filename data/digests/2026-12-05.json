@@ -1,0 +1,75 @@
+{
+  "date": "2026-12-05",
+  "beats": {
+    "AI": [
+      {
+        "title": "Inside Ode with Anthropic's $1.5B AI Services Bet | Eddie Siegel & Hu\u2026",
+        "source": "Latent Space",
+        "url": "https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/",
+        "what": "Latent Space podcast featured Eddie Siegel and Hugh Wimberly discussing Ode's AI services model.",
+        "why": "It shares practical insights on building and pricing products in an era of cheap code.",
+        "impact": "Informs product pricing and team structures for solo builders."
+      },
+      {
+        "title": "Inside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt",
+        "source": "Latent Space",
+        "url": "https://latent.space/p/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt/",
+        "what": "Artificial Analysis rebuilt its leaderboard to version 5 for tracking model performance.",
+        "why": "It provides engineers with upgraded benchmarks to evaluate new foundational models.",
+        "impact": "Helps select the right underlying models for voice agent development."
+      }
+    ],
+    "Design": [
+      {
+        "title": "RIGHT Way to Build Claude Apps",
+        "source": "UX Planet",
+        "url": "https://uxplanet.org/right-way-to-build-claude-apps-726d45ec6da1?source=rss----819cc2aaeee0---4",
+        "what": "An overview of the RIGHT way to build desktop apps using Anthropic's new Claude Apps feature.",
+        "why": "It provides tactical guidance on leveraging Anthropic's latest native app development capabilities.",
+        "impact": "Speeds up hands-on prototyping."
+      },
+      {
+        "title": "UX Research Cheat Sheet",
+        "source": "Nielsen Norman Group",
+        "url": "https://www.nngroup.com/articles/ux-research-cheat-sheet/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+        "what": "A UX research cheat sheet mapping out methods for each product development stage by NN/g.",
+        "why": "It helps structure product validation efficiently without getting bogged down in process.",
+        "impact": "Improves solo validation workflows."
+      },
+      {
+        "title": "To write better, break the rules",
+        "source": "UX Collective",
+        "url": "https://uxdesign.cc/to-write-better-break-the-rules-324f1d589c9e?source=rss----138adf9c44c---4",
+        "what": "A UX Collective piece arguing that traditional copywriting rules no longer work in current markets.",
+        "why": "It challenges conventional microcopy and UX writing approaches for modern AI interfaces.",
+        "impact": "Refines voice agent prompt copy."
+      }
+    ],
+    "Voice AI": [
+      {
+        "title": "Askraa on Instagram: \"Her AI listens while it talks? \ud83c\udf99\ufe0f OpenAI just l\u2026",
+        "source": "instagram.com",
+        "url": "https://www.instagram.com/reel/DgiI2PfR2J2",
+        "what": "OpenAI launched GPT-Live, a voice model that handles true full-duplex conversation and real-time interruption.",
+        "why": "It sets a new native capability standard for building conversational voice agents that listen while speaking.",
+        "impact": "Test full-duplex flows in your agent"
+      },
+      {
+        "title": "Google just gave Antigravity a voice. Here's why developers will now\u2026",
+        "source": "thenewstack.io",
+        "url": "https://thenewstack.io/gemini-live-voice-coding",
+        "what": "Google introduced Gemini 4 Live with multimodal output, pairing glanceable visual responses with audio.",
+        "why": "It opens up new UX patterns for voice agents that combine spoken dialogue with on-screen visual context.",
+        "impact": "Design multimodal voice-visual UI"
+      },
+      {
+        "title": "ElevenLabs on Facebook: \"Power conversational workflows with producti\u2026",
+        "source": "facebook.com",
+        "url": "https://www.facebook.com/elevenlabsio/posts/power-conversational-workflows-with-production-ready-voice-ai/1133570262878186",
+        "what": "ElevenLabs released production-ready voice AI tooling tailored for powering conversational workflows.",
+        "why": "It gives builders direct API-level access to high-performance voice infrastructure for apps.",
+        "impact": "Integrate production voice APIs"
+      }
+    ]
+  }
+}
