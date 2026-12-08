@@ -1,0 +1,72 @@
+{
+  "date": "2026-12-08",
+  "beats": {
+    "AI": [
+      {
+        "title": "The Case for AI Systems Engineering",
+        "source": "Latent Space",
+        "url": "https://latent.space/p/aisys/",
+        "what": "Latent Space published a guide on systems thinking for AI engineering.",
+        "why": "It offers actionable architectural patterns for building robust AI products.",
+        "impact": "Improves your full-stack AI development approach."
+      }
+    ],
+    "Design": [
+      {
+        "title": "Abhishek Rampal on Facebook: \"Figma just brought its AI canvas direct\u2026",
+        "source": "facebook.com",
+        "url": "https://www.facebook.com/abhishekrampalofficial/videos/figma-just-brought-its-ai-canvas-directly-into-chatgpt-you-can-now-open-figma-wo/1855101275696331",
+        "what": "Figma integrated its AI canvas directly into ChatGPT for live collaboration.",
+        "why": "It bridges ideation and conversational AI workflows seamlessly.",
+        "impact": "Speeds up prototyping directly inside chat workflows."
+      },
+      {
+        "title": "UI Design Upgrade - Claude Code Skill for Frontend UX",
+        "source": "mcpmarket.com",
+        "url": "https://mcpmarket.com/tools/skills/ui-design-upgrade",
+        "what": "A new Claude Code skill, UI Design Upgrade, refines frontend interfaces automatically.",
+        "why": "It audits and fixes contrast and interactive states without breaking app logic.",
+        "impact": "Instantly improves generated frontend code quality."
+      },
+      {
+        "title": "Medium",
+        "source": "medium.com",
+        "url": "https://medium.com/@ryanmarfone/one-year-later-what-actually-changed-in-design-since-i-started-this-series-af11c84294b7",
+        "what": "AI-generated UI tools now build functional interfaces using custom components and tokens.",
+        "why": "Generated screens have moved from generic templates to company-specific layouts.",
+        "impact": "Reduces the gap between prompt and production-ready code."
+      }
+    ],
+    "Voice AI": [
+      {
+        "title": "Artemis release notes - Kore.ai Docs",
+        "source": "docs.kore.ai",
+        "url": "https://docs.kore.ai/agent-platform/release-notes/recent-updates",
+        "what": "Kore.ai added Grok realtime voice models to its speech-to-speech voice provider options.",
+        "why": "It gives builders another major foundational model option for real-time voice apps.",
+        "impact": "Test Grok for your voice stack"
+      },
+      {
+        "title": "Medium",
+        "source": "medium.com",
+        "url": "https://medium.com/@akhanriz/why-i-built-bridgeside-ai-when-the-market-already-had-voice-ai-platforms-8e02304dab77",
+        "what": "An analysis highlights that low latency and natural voice quality are no longer bottlenecks for agents.",
+        "why": "The focus has fully shifted from core tech feasibility to adoption and call center integration.",
+        "impact": "Shift focus to user acquisition"
+      },
+      {
+        "title": "Personal AI Agents Raise Contact Center Fraud and Identity Risks | We\u2026",
+        "source": "welcome.ai",
+        "url": "https://welcome.ai/content/personal-ai-agents-raise-contact-center-fraud-and-identity-risks",
+        "what": "Welcome.AI discussed how personal AI agents raise contact center fraud and identity risks.",
+        "why": "Security and bot detection are becoming crucial constraints for outbound voice agent deployments.",
+        "impact": "Implement digital signatures"
+      }
+    ]
+  },
+  "carried_over": {
+    "AI": "2026-12-07",
+    "Design": "2026-12-06",
+    "Voice AI": "2026-12-06"
+  }
+}
