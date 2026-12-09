@@ -1,0 +1,86 @@
+{
+  "date": "2026-12-09",
+  "beats": {
+    "AI": [
+      {
+        "title": "AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent",
+        "source": "arXiv",
+        "url": "https://arxiv.org/abs/2612.13684v1",
+        "what": "AmphionLive, an open-source full-duplex voice interaction agent, was released.",
+        "why": "It provides a ready-to-use architecture pairing a fast spoken frontend with an LLM backend.",
+        "impact": "Accelerates building custom voice agents."
+      },
+      {
+        "title": "Heimdal: A PII Masking Model That Outperforms OpenAI's Privacy Filter\u2026",
+        "source": "arXiv",
+        "url": "https://arxiv.org/abs/2612.13614v1",
+        "what": "Bineric Heimdal, a multilingual PII masking model, was introduced.",
+        "why": "It strips personal data locally before it hits any LLM, preserving privacy across 25 languages.",
+        "impact": "Easy drop-in privacy layer for agent prompts."
+      },
+      {
+        "title": "[AINews] Nano Banana 3: Editability is All You Need",
+        "source": "Latent Space",
+        "url": "https://latent.space/p/ainews-nano-banana-3-editability-is-all-you-need/",
+        "what": "Google released Nano Banana 3, its latest state-of-the-art image generation model.",
+        "why": "It dramatically improves editability, moving closer to a full Photoshop replacement.",
+        "impact": "Useful for multimodal product design features."
+      }
+    ],
+    "Design": [
+      {
+        "title": "Abhishek Rampal on Facebook: \"Figma just brought its AI canvas direct\u2026",
+        "source": "facebook.com",
+        "url": "https://www.facebook.com/abhishekrampalofficial/videos/figma-just-brought-its-ai-canvas-directly-into-chatgpt-you-can-now-open-figma-wo/1855101275696331",
+        "what": "Figma integrated its AI canvas directly into ChatGPT for live collaboration.",
+        "why": "It bridges ideation and conversational AI workflows seamlessly.",
+        "impact": "Speeds up prototyping directly inside chat workflows."
+      },
+      {
+        "title": "UI Design Upgrade - Claude Code Skill for Frontend UX",
+        "source": "mcpmarket.com",
+        "url": "https://mcpmarket.com/tools/skills/ui-design-upgrade",
+        "what": "A new Claude Code skill, UI Design Upgrade, refines frontend interfaces automatically.",
+        "why": "It audits and fixes contrast and interactive states without breaking app logic.",
+        "impact": "Instantly improves generated frontend code quality."
+      },
+      {
+        "title": "Medium",
+        "source": "medium.com",
+        "url": "https://medium.com/@ryanmarfone/one-year-later-what-actually-changed-in-design-since-i-started-this-series-af11c84294b7",
+        "what": "AI-generated UI tools now build functional interfaces using custom components and tokens.",
+        "why": "Generated screens have moved from generic templates to company-specific layouts.",
+        "impact": "Reduces the gap between prompt and production-ready code."
+      }
+    ],
+    "Voice AI": [
+      {
+        "title": "\ufe0f A 122B full-duplex voice AI that can run on a 1x RTX 4090 with 64GB\u2026",
+        "source": "x.com",
+        "url": "https://x.com/TeksEdge/status/2130391977472786822",
+        "what": "A 122B full-duplex voice AI capable of running on a single RTX 4090 was released.",
+        "why": "It brings local full-duplex conversational intelligence within reach of independent builders.",
+        "impact": "Test advanced local voice models on consumer hardware."
+      },
+      {
+        "title": "[News] PeopleX Announces New AI Conversational Model with 0-Second Re\u2026",
+        "source": "note.com",
+        "url": "https://note.com/natty_toucan386/n/n0e9d15f85c6b?hl=en",
+        "what": "PeopleX announced a new conversational model targeting zero-second response times.",
+        "why": "Zero-latency responses are critical for natural, human-like voice agent interactions.",
+        "impact": "Evaluate ultra-low latency techniques for your agent."
+      },
+      {
+        "title": "Voice AI startup Color launches with $12.5M seed",
+        "source": "dealroom.co",
+        "url": "https://dealroom.co/news/180093-voice-ai-startup-color-launches-with-12-5m-seed",
+        "what": "Voice AI startup Color launched with a $12.5 million seed round.",
+        "why": "Highlights ongoing market validation and venture backing for everyday voice assistants.",
+        "impact": "Benchmark against funded consumer voice products."
+      }
+    ]
+  },
+  "carried_over": {
+    "Design": "2026-12-06"
+  }
+}
