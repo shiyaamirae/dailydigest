@@ -1,0 +1,83 @@
+{
+  "date": "2026-12-11",
+  "beats": {
+    "AI": [
+      {
+        "title": "Decision Models for Security: Gemini Leads, Jev Is Leaky and Clef Cos\u2026",
+        "source": "Latent Space",
+        "url": "https://latent.space/p/decision-models-security/",
+        "what": "Latent Space tested decision models for blocking hijacked tool calls securely.",
+        "why": "Crucial for securing agentic workflows against malicious injection attacks.",
+        "impact": "Guides agent security architecture"
+      },
+      {
+        "title": "AHa-3D: 3D-Based Feedback and Refinement Loop for Agentic Real2Sim",
+        "source": "arXiv",
+        "url": "https://arxiv.org/abs/2612.15487v1",
+        "what": "AHa-3D introduces a 3D-based feedback and refinement loop for agentic Real2Sim.",
+        "why": "Advances spatial reconstruction and agentic environment generation from video.",
+        "impact": "Enhances spatial agent loops"
+      },
+      {
+        "title": "How Trustworthy Are Partial Spoof Detectors? A Cross-Domain Operation\u2026",
+        "source": "arXiv",
+        "url": "https://arxiv.org/abs/2612.15384v1",
+        "what": "Researchers audited partial spoof detectors for speaker recognition.",
+        "why": "Directly impacts security and verification reliability for voice agents.",
+        "impact": "Informs voice agent anti-spoofing"
+      }
+    ],
+    "Design": [
+      {
+        "title": "Claude Prompting 2.0: 8 New Rules for Better Results",
+        "source": "UX Planet",
+        "url": "https://uxplanet.org/claude-prompting-2-0-8-new-rules-for-better-results-b74ca67e8170?source=rss----819cc2aaeee0---4",
+        "what": "Anthropic published eight new rules and anti-patterns for prompting Claude effectively.",
+        "why": "It provides immediate actionable techniques to improve AI output quality for builders.",
+        "impact": "Refines daily prompt engineering workflows"
+      },
+      {
+        "title": "Temp love: why de-slopping comes too late",
+        "source": "UX Collective",
+        "url": "https://uxdesign.cc/temp-love-why-de-slopping-comes-too-late-20179c9fbcdc?source=rss----138adf9c44c---4",
+        "what": "UX Collective explored the design trap of falling for initial AI mockups.",
+        "why": "It highlights the psychological pitfalls of accepting subpar AI-generated designs.",
+        "impact": "Encourages higher design standards"
+      },
+      {
+        "title": "AI slop has an author",
+        "source": "UX Collective",
+        "url": "https://uxdesign.cc/ai-slop-has-an-author-d4b12d6cf058?source=rss----138adf9c44c---4",
+        "what": "UX Collective discussed accountability for sloppy AI-assisted design work.",
+        "why": "It addresses the human responsibility behind managing AI-driven creative output.",
+        "impact": "Improves product quality control"
+      }
+    ],
+    "Voice AI": [
+      {
+        "title": "Accurate, robust transcription for real-world audio",
+        "source": "blog.google",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1",
+        "what": "Google launched Gemini Transcribe 1 and Live 1 for real-world audio transcription and voice agents.",
+        "why": "Provides robust enterprise-grade transcription models you can integrate into new voice pipelines.",
+        "impact": "Test as your new STT backend."
+      },
+      {
+        "title": "Rohan Paul on X: \"Interruption latency is becoming the number to watc\u2026",
+        "source": "x.com",
+        "url": "https://x.com/rohanpaul_ai/status/2130787636457738718/video/2",
+        "what": "Familiar-1 launched as a 27B full-duplex model boasting sub-second interruption latency.",
+        "why": "It matches top proprietary models in naturalness and speed while listening continuously while talking.",
+        "impact": "Evaluate open models for low-latency barge-in."
+      },
+      {
+        "title": "OpenAI retires ChatGPT Standard and Advanced Voice tomorrow \u2014 here is\u2026",
+        "source": "techradar.com",
+        "url": "https://www.techradar.com/ai-platforms-assistants/openai-retires-chatgpt-standard-and-advanced-voice-tomorrow-here-is-everything-you-need-to-know",
+        "what": "OpenAI is officially retiring Standard and Advanced voice modes to shift fully to Live voice.",
+        "why": "Marks the industry-wide consolidation toward real-time native voice interfaces.",
+        "impact": "Benchmark your agent against GPT-Live."
+      }
+    ]
+  }
+}
