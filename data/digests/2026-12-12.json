@@ -1,0 +1,75 @@
+{
+  "date": "2026-12-12",
+  "beats": {
+    "AI": [
+      {
+        "title": "Inside Lovable: Engineering the $13B Vibe Coding Machine \u2014 A Latent S\u2026",
+        "source": "Latent Space",
+        "url": "https://latent.space/p/lovable/",
+        "what": "Latent Space interviewed Lovable's CTO on engineering a $13B vibe coding platform.",
+        "why": "Provides architectural insights into scaling multi-agent coding systems effectively.",
+        "impact": "Direct patterns for building autonomous coding products."
+      },
+      {
+        "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+        "source": "OpenAI",
+        "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+        "what": "Mozilla used GPT-6 Cyber to find 146 Firefox bugs in three weeks of testing.",
+        "why": "Demonstrates real-world software security auditing capabilities at scale.",
+        "impact": "New paradigm for automated testing in your own software builds."
+      },
+      {
+        "title": "Introducing GPT\u20116.3 Astra",
+        "source": "OpenAI",
+        "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+        "what": "OpenAI introduced GPT-6.3 Astra as its new flagship model for complex work.",
+        "why": "Represents the latest capability jump in core foundational model intelligence.",
+        "impact": "Immediate upgrade option for powering your voice and app logic."
+      }
+    ],
+    "Design": [
+      {
+        "title": "Claude Explore: The Beginning of Anthropic\u2019s App Store",
+        "source": "UX Planet",
+        "url": "https://uxplanet.org/claude-explore-the-beginning-of-anthropics-app-store-72048f2b2628?source=rss----819cc2aaeee0---4",
+        "what": "Anthropic is moving toward launching its own App Store with Claude Explore.",
+        "why": "It opens up new distribution channels and interface paradigms for AI builders.",
+        "impact": "Evaluate for publishing your voice agent extensions."
+      },
+      {
+        "title": "Form follows prompt",
+        "source": "UX Collective",
+        "url": "https://uxdesign.cc/form-follows-prompt-3e8ddeb42f2e?source=rss----138adf9c44c---4",
+        "what": "An exploration of how AI is fundamentally rewriting the product design process.",
+        "why": "It highlights the shift toward prompt-driven interfaces and solo-builder workflows.",
+        "impact": "Adapt your design process for prompt-first development."
+      },
+      {
+        "title": "The Secret Of Tomorrow: Moving Beyond Flat Design To Interactive Expe\u2026",
+        "source": "Smashing Magazine",
+        "url": "https://smashingmagazine.com/2026/12/moving-beyond-flat-design-interactive-experiences/",
+        "what": "Smashing Magazine explores moving beyond flat design to interactive UI experiences.",
+        "why": "New design trends directly impact how users interact with modern applications.",
+        "impact": "Apply emerging interactive patterns to voice-visual hybrid UIs."
+      }
+    ],
+    "Voice AI": [
+      {
+        "title": "Text-to-speech tools that can express emotion",
+        "source": "Deepgram",
+        "url": "https://deepgram.com/blog/text-to-speech-tools-emotion-control",
+        "what": "Deepgram released a guide on text-to-speech tools capable of expressing emotion.",
+        "why": "Emotional nuance is critical for building natural, engaging voice agent interfaces.",
+        "impact": "Improves conversational agent design"
+      },
+      {
+        "title": "Python text-to-speech APIs: a complete production guide",
+        "source": "Deepgram",
+        "url": "https://deepgram.com/blog/python-text-to-speech-api-production-guide",
+        "what": "Deepgram published a complete production guide for Python text-to-speech APIs.",
+        "why": "Provides direct, actionable integration patterns for hands-on voice developers.",
+        "impact": "Speeds up voice agent implementation"
+      }
+    ]
+  }
+}
