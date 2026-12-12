@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-13",
+  "beats": {
+    "AI": [
+      {
+        "title": "[AINews] GPT-6.3 Astra: OpenAI's 11th Birthday gift is smarter, 3x ch\u2026",
+        "source": "Latent Space",
+        "url": "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/",
+        "what": "Latent Space covered GPT-6.3 Astra, featuring native audio/video and a 3x lower cost.",
+        "why": "It offers cheaper native multimodal capabilities useful for building modern voice agents.",
+        "impact": "Lowers voice agent API costs"
+      },
+      {
+        "title": "[AINews] TRACE Act tracks Open Weights Downloads",
+        "source": "Latent Space",
+        "url": "https://latent.space/p/ainews-template-substack-style-02ee96225573512b/",
+        "what": "The TRACE Act tracking open weights model downloads was reported on Latent Space.",
+        "why": "It introduces new compliance rules for developers downloading open-weight models.",
+        "impact": "Affects open-weight tool selection"
+      }
+    ],
+    "Design": [
+      {
+        "title": "AI for UX: Getting Started with 6 Core Proficiencies",
+        "source": "Nielsen Norman Group",
+        "url": "https://www.nngroup.com/articles/ai-ux-getting-started/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+        "what": "NN/g published a guide on mastering six core proficiencies for AI-driven UX work.",
+        "why": "It bridges the gap between casual AI use and truly skilled, high-value execution.",
+        "impact": "Improves daily AI tool usage"
+      },
+      {
+        "title": "Your plane is built to withstand the worst. Why isn\u2019t your product?",
+        "source": "UX Collective",
+        "url": "https://uxdesign.cc/your-plane-is-built-to-withstand-the-worst-why-isnt-your-product-07f4eb291abc?source=rss----138adf9c44c---4",
+        "what": "UX Collective shared aviation-inspired lessons on building graceful product failures.",
+        "why": "Reliability is paramount when designing autonomous and agentic interfaces.",
+        "impact": "Better error state design"
+      }
+    ],
+    "Voice AI": [
+      {
+        "title": "OpenAI launches GPT-6.3 Astra with native audio-video perception and\u2026",
+        "source": "venturebeat.com",
+        "url": "https://venturebeat.com/technology/openai-launches-gpt-6-3-astra-with-native-audio-video-perception-and-24-hour-persistent-mode",
+        "what": "OpenAI launched GPT-6.3 Astra featuring native audio-video perception and 24-hour persistent mode.",
+        "why": "It sets a new capability baseline for native multimodal real-time voice and video agents.",
+        "impact": "Upgrade your voice agent stack to test native multimodal APIs immediately."
+      },
+      {
+        "title": "GPT-Live Explained (What Still Works, Limits + Setup)",
+        "source": "youtube.com",
+        "url": "https://www.youtube.com/watch?v=Ctll1XdJiGg",
+        "what": "ChatGPT's legacy voice modes were retired in favor of GPT-Live for all voice chats.",
+        "why": "Old standard and advanced voice models are gone, shifting all production traffic to GPT-Live.",
+        "impact": "Audit your existing voice integrations to ensure compatibility with GPT-Live."
+      },
+      {
+        "title": "ElevenReader Adds Automatic Character Voices for Full-Cast AI Listeni\u2026",
+        "source": "youtube.com",
+        "url": "https://www.youtube.com/watch?v=Q63FvDnWqW4",
+        "what": "ElevenReader added automatic character voices for full-cast AI listening.",
+        "why": "It introduces advanced multi-voice management and role assignment for long-form audio.",
+        "impact": "Study their multi-voice orchestration pattern for dynamic conversational casting."
+      }
+    ]
+  }
+}
