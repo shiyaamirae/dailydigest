@@ -1,0 +1,83 @@
+{
+  "date": "2026-12-14",
+  "beats": {
+    "AI": [
+      {
+        "title": "\"Here's what you missed in AI in the last 24 hours \ud83d\udc47 1. OpenAI introd\u2026",
+        "source": "instagram.com",
+        "url": "https://www.instagram.com/p/Dg47_yxkdpv",
+        "what": "OpenAI introduced GPT-6.3 Astra with native audio-video and day-long autonomy.",
+        "why": "It sets a new benchmark for multimodal voice agents and long-horizon execution.",
+        "impact": "Directly upgrades core capabilities for voice agent builders."
+      },
+      {
+        "title": "A 16-Year-Old Built An AI Side Hustle Overnight\u2014It Made $23,000 In 24\u2026",
+        "source": "ndtvprofit.com",
+        "url": "https://www.ndtvprofit.com/technology/a-16-year-old-built-an-ai-side-hustle-overnight-it-made-23-000-in-24-hours-12457652",
+        "what": "A teenager built a profitable web app overnight using Higgsfield AI.",
+        "why": "Demonstrates rapid product deployment leveraging high-level creator platforms.",
+        "impact": "Provides a useful reference pattern for fast solo prototyping."
+      },
+      {
+        "title": "Chinese-speaking hackers used AI to breach 80 different US government\u2026",
+        "source": "cbs58.com",
+        "url": "https://www.cbs58.com/news/chinese-speaking-hackers-used-ai-to-breach-80-different-us-government-websites-in-hours-researchers-say",
+        "what": "Hackers used AI to rapidly compromise over 80 US government websites.",
+        "why": "Highlights the accelerating velocity of automated offensive security tools.",
+        "impact": "Reinforces the need for robust security layers in agentic apps."
+      }
+    ],
+    "Design": [
+      {
+        "title": "Every blocker is a tool you haven\u2019t built yet",
+        "source": "UX Collective",
+        "url": "https://uxdesign.cc/every-blocker-is-a-tool-you-havent-built-yet-b29b12b7e5bb?source=rss----138adf9c44c---4",
+        "what": "Designers are building custom internal micro-tools using AI to solve specific workflow blockers.",
+        "why": "It shows how solo builders and designers can leverage AI to code custom utilities for hands-on creation.",
+        "impact": "Build custom mini-tools to accelerate your voice agent workflow."
+      },
+      {
+        "title": "How learning about code changed the way I design with AI",
+        "source": "UX Collective",
+        "url": "https://uxdesign.cc/how-learning-about-code-changed-the-way-i-design-with-ai-30031194c958?source=rss----138adf9c44c---4",
+        "what": "An exploration of why learning basic code fundamentally improves how designers prompt and build with AI.",
+        "why": "Bridging design and code is essential for solo AI builders handling development without handoffs.",
+        "impact": "Enhance your prompt engineering by understanding underlying code structures."
+      },
+      {
+        "title": "AI won\u2019t tell you what you need to hear. Your idea sucks.",
+        "source": "UX Collective",
+        "url": "https://uxdesign.cc/ai-wont-tell-you-what-you-need-to-hear-your-idea-sucks-4266997980ca?source=rss----138adf9c44c---4",
+        "what": "An argument that synthetic users and AI research cannot replace the critical human validation your ideas need.",
+        "why": "Highlights the limits of AI-driven validation when shaping innovative product experiences.",
+        "impact": "Do not rely solely on synthetic feedback for your voice agent UX."
+      }
+    ],
+    "Voice AI": [
+      {
+        "title": "Caplena launches voice-first surveys that customers answer by talking\u2026",
+        "source": "customerthink.com",
+        "url": "https://customerthink.com/caplena-launches-voice-first-surveys-that-customers-answer-by-talking-and-that-analyze-themselves",
+        "what": "Caplena launched voice-first surveys allowing customers to answer questions by talking directly to AI.",
+        "why": "It showcases a novel UX pattern for conversational data collection that you can adapt for your own agent.",
+        "impact": "New voice interaction UX pattern"
+      },
+      {
+        "title": "Permut Conversational AI Agents for Ecommerce Customer Service",
+        "source": "welcome.ai",
+        "url": "https://welcome.ai/solution/permut-conversational-ai-agents-for-ecommerce-customer-service",
+        "what": "Permut released a platform for building and managing conversational AI agents for ecommerce support.",
+        "why": "It provides a concrete reference point for domain-specific agent workflows and deployment patterns.",
+        "impact": "Ecommerce agent architecture reference"
+      },
+      {
+        "title": "IVR Statistics 2026: 60+ Stats on Containment, Cost & AI",
+        "source": "cloudtalk.io",
+        "url": "https://www.cloudtalk.io/blog/ivr-statistics",
+        "what": "New Metrigy data shows 37.6% of companies plan to fully replace traditional IVR with conversational AI.",
+        "why": "It signals a massive enterprise shift and market demand for drop-in telephony voice agents.",
+        "impact": "Validates market demand for telephony agents"
+      }
+    ]
+  }
+}
