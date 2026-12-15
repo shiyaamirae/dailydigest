@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-16",
+  "beats": {
+    "AI": [
+      {
+        "title": "How Meesho lets AI clear low-risk pull requests",
+        "source": "OpenAI",
+        "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+        "what": "Meesho launched an AI code review system using the Codex SDK to clear low-risk pull requests.",
+        "why": "It demonstrates a production pattern for automating developer workflows safely with guardrails.",
+        "impact": "Automate routine pull request reviews"
+      },
+      {
+        "title": "[AINews] OpenAI\u2019s Skydive makes for 10x-26x faster Realtime Computer\u2026",
+        "source": "Latent Space",
+        "url": "https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89/",
+        "what": "Latent Space covered OpenAI's Skydive, enabling 10x-26x faster Realtime Computer Use.",
+        "why": "Massively speeds up multimodal agent interactions on local machines.",
+        "impact": "Build faster local agent loops"
+      },
+      {
+        "title": "How Harbor Became the Standard for AI Agent Evals \u2014 Alex Shaw, Manife\u2026",
+        "source": "Latent Space",
+        "url": "https://latent.space/p/harbor/",
+        "what": "Latent Space explored how Harbor became the industry standard for AI agent evals.",
+        "why": "Reliable evaluation is the biggest bottleneck when building production agents.",
+        "impact": "Adopt standard agent eval frameworks"
+      }
+    ],
+    "Design": [
+      {
+        "title": "20 Claude Anti-patterns That Lead To Poor Performance",
+        "source": "UX Planet",
+        "url": "https://uxplanet.org/20-claude-anti-patterns-that-lead-to-poor-performance-c471dad889a4?source=rss----819cc2aaeee0---4",
+        "what": "UX Planet published 20 anti-patterns for working with Claude to avoid poor performance.",
+        "why": "It directly improves how you prompt and structure interactions with advanced coding models.",
+        "impact": "Refine your AI coding workflows"
+      },
+      {
+        "title": "Human-in-the-loop AI needs more than an \u201cApprove\u201d button",
+        "source": "UX Collective",
+        "url": "https://uxdesign.cc/human-in-the-loop-ai-needs-more-than-an-approve-button-682a1b9e45d3?source=rss----138adf9c44c---4",
+        "what": "UX Collective examines how to design genuine human oversight instead of mere approve buttons.",
+        "why": "It addresses a critical safety and UX flaw in agentic workflows like voice agents.",
+        "impact": "Design better agent guardrails"
+      },
+      {
+        "title": "Debugging Mobile Applications On Real Devices",
+        "source": "Smashing Magazine",
+        "url": "https://smashingmagazine.com/2026/12/debugging-mobile-applications-real-devices/",
+        "what": "Smashing Magazine shared best practices and tools for debugging mobile apps on real devices.",
+        "why": "Essential for testing real-world client-side deployment of agentic mobile interfaces.",
+        "impact": "Improve cross-device testing"
+      }
+    ],
+    "Voice AI": [
+      {
+        "title": "How does text-to-speech for voice agents differ from text-to-speech f\u2026",
+        "source": "Deepgram",
+        "url": "https://deepgram.com/blog/conversation-native-text-to-speech-voice-agents",
+        "what": "Deepgram published a guide on how text-to-speech requirements differ for voice agents versus content.",
+        "why": "It addresses the specific latency and expressivity constraints needed for real-time conversational agents.",
+        "impact": "Improves real-time voice agent prompt design"
+      }
+    ]
+  }
+}
