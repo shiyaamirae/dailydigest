@@ -1,0 +1,83 @@
+{
+  "date": "2026-12-17",
+  "beats": {
+    "AI": [
+      {
+        "title": "Pushing the frontier of natural conversations with Gemini Live 1 and\u2026",
+        "source": "Google DeepMind",
+        "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+        "what": "Google DeepMind released Gemini Live 1 and Gemini Live Duplex 1 for natural conversations.",
+        "why": "It advances real-time speech interaction capabilities critical for voice agent development.",
+        "impact": "Directly test and apply new voice patterns"
+      },
+      {
+        "title": "Agensh 1.5: Advancing the Cost-Performance Pareto Frontier with Multi\u2026",
+        "source": "arXiv",
+        "url": "https://arxiv.org/abs/2612.26966v1",
+        "what": "Agensh 1.5 launched a scalable, multi-agent harness pushing the cost-performance Pareto frontier.",
+        "why": "It demonstrates how multi-agent test-time scaling improves efficiency for production workflows.",
+        "impact": "Adopt multi-agent harnesses for builders"
+      },
+      {
+        "title": "Skydive Duo: Bridge, Don't Swallow -- A Differentiable Latent Harness\u2026",
+        "source": "arXiv",
+        "url": "https://arxiv.org/abs/2612.27098v1",
+        "what": "Researchers introduced Skydive Duo, a latent harness bridging frozen LLMs with full-duplex speech.",
+        "why": "It enables low-latency multimodal reasoning over continuous sensory streams without brute-force token swallowing.",
+        "impact": "Incorporate low-latency speech bridging"
+      }
+    ],
+    "Design": [
+      {
+        "title": "Keeping a conversation honest",
+        "source": "UX Collective",
+        "url": "https://uxdesign.cc/keeping-a-conversation-honest-1b4a7708dd29?source=rss----138adf9c44c---4",
+        "what": "A UX case study explores grounding conversational AI to prevent hallucination during long-form audio dialogue processing.",
+        "why": "It addresses core conversational reliability challenges essential for building functional voice agents.",
+        "impact": "Improves voice agent grounding"
+      },
+      {
+        "title": "AI made our prototypes look finished before anyone decided anything",
+        "source": "UX Collective",
+        "url": "https://uxdesign.cc/ai-made-our-prototypes-look-finished-before-anyone-decided-anything-32cb185a1139?source=rss----138adf9c44c---4",
+        "what": "A design team shares how high-fidelity AI prototypes prematurely closed user testing and changed their validation workflow.",
+        "why": "High-fidelity prototypes can skew user feedback before product mechanics are truly validated.",
+        "impact": "Refines prototyping strategy"
+      },
+      {
+        "title": "How to Make Claude Code 10x Better",
+        "source": "UX Planet",
+        "url": "https://uxplanet.org/how-to-make-claude-code-10x-better-d4908a4ed996?source=rss----819cc2aaeee0---4",
+        "what": "An exploration into advanced techniques for optimizing Claude Code workflows beyond basic prompt engineering.",
+        "why": "Provides actionable methods to improve AI-driven development efficiency and output quality.",
+        "impact": "Optimizes solo dev workflow"
+      }
+    ],
+    "Voice AI": [
+      {
+        "title": "OpenAI Releases Voice Model That Can Think, Reason, Respond Like A Hu\u2026",
+        "source": "mediapost.com",
+        "url": "https://www.mediapost.com/publications/article/416390/**openai**-voice-model-thinks-reasons-responds-like.html",
+        "what": "OpenAI launched a new generation ChatGPT voice model with reasoning capabilities.",
+        "why": "It brings advanced human-like thinking and reasoning directly into real-time voice interfaces.",
+        "impact": "Test and integrate new reasoning voice APIs."
+      },
+      {
+        "title": "AI Answering Introduces AI Call Center with Human Escalation",
+        "source": "webdisclosure.com",
+        "url": "https://www.webdisclosure.com/press-release/ai-answering-introduces-ai-call-center-with-human-escalation-oMYbuR0As61",
+        "what": "AI Answering launched an AI call center platform with structured intake and human escalation.",
+        "why": "It pairs voice agents with practical routing flows like outbound calling and live transfer.",
+        "impact": "Study production fallback and transfer patterns."
+      },
+      {
+        "title": "What 60 Million Prompts Reveal About Real-World AI Adoption",
+        "source": "dejan.ai",
+        "url": "https://dejan.ai/blog/what-60-million-prompts-reveal-about-real-world-ai-adoption",
+        "what": "Google published the ATLAS 2.0 report analyzing 60 million conversational AI prompts.",
+        "why": "It reveals real-world adoption trends and usage patterns across global interactions.",
+        "impact": "Align voice product design with actual usage data."
+      }
+    ]
+  }
+}
