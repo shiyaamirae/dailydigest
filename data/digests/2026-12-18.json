@@ -1,0 +1,83 @@
+{
+  "date": "2026-12-18",
+  "beats": {
+    "AI": [
+      {
+        "title": "Project Alicization Technical Report: Building ALICE, a Modular Full-\u2026",
+        "source": "arXiv",
+        "url": "https://arxiv.org/abs/2612.28911v1",
+        "what": "Project Alicization released ALICE, a modular full-duplex voice runtime with sub-second interruption handling.",
+        "why": "It directly targets the architectural patterns needed to build low-latency, responsive voice agents.",
+        "impact": "Directly usable patterns for voice agent development"
+      },
+      {
+        "title": "[AINews] Claude Conjectures \u2014 up to $100M to test hypotheses from 2.3\u2026",
+        "source": "Latent Space",
+        "url": "https://latent.space/p/ainews-claude-conjectures/",
+        "what": "Latent Space covered Anthropic's unreleased Model 7 and a $100M test of hypotheses from AI-generated leads.",
+        "why": "Provides an early look at frontier model trajectories and new techniques for automated R&D workflows.",
+        "impact": "Insights into upcoming model capabilities and workflows"
+      },
+      {
+        "title": "Top 5 AI Software Development Trends of 2026",
+        "source": "Latent Space",
+        "url": "https://latent.space/p/top-5-ai-dev-trends-2026/",
+        "what": "Latent Space published its top 5 software development trends of 2026, featuring token-maxxing and rogue agents.",
+        "why": "Surfaces emerging practical engineering paradigms for solo builders managing autonomous AI loops.",
+        "impact": "New mental models for AI-driven software engineering"
+      }
+    ],
+    "Design": [
+      {
+        "title": "How to Avoid the Vibe-Coded Design Look When Building with Claude",
+        "source": "UX Planet",
+        "url": "https://uxplanet.org/how-to-avoid-the-vibe-coded-design-look-when-building-with-claude-a7f05ebdaf0d?source=rss----819cc2aaeee0---4",
+        "what": "An article on UX Planet outlines the best UI libraries to avoid the generic vibe-coded look when building with Claude Code.",
+        "why": "It helps AI builders bypass default UI aesthetics to ship more polished, distinctive product interfaces.",
+        "impact": "Improves interface quality of your builds"
+      },
+      {
+        "title": "The safe AI choice means paying a premium to fall behind",
+        "source": "UX Collective",
+        "url": "https://uxdesign.cc/the-safe-ai-choice-means-paying-a-premium-to-fall-behind-e933231a3cce?source=rss----138adf9c44c---4",
+        "what": "UX Collective published an analysis arguing that buying safe, conventional enterprise AI options causes companies to fall behind.",
+        "why": "It challenges conventional risk-averse tool selection in favor of adopting more agile, cutting-edge AI stacks.",
+        "impact": "Guides strategic AI tool selection"
+      },
+      {
+        "title": "The \u201cjigglenomics\u201d of GTA VI",
+        "source": "UX Collective",
+        "url": "https://uxdesign.cc/the-jigglenomics-of-gta-vi-9a09623f65a4?source=rss----138adf9c44c---4",
+        "what": "UX Collective explores the unique regional digital UX design competencies and cultural influences behind GTA VI.",
+        "why": "Offers rare design perspective on complex interactive environments and high-fidelity product personality.",
+        "impact": "Inspires richer product personality"
+      }
+    ],
+    "Voice AI": [
+      {
+        "title": "Meta Opens Muse Realtime Voice to Developers Through Model API",
+        "source": "unite.ai",
+        "url": "https://www.unite.ai/meta-opens-muse-realtime-voice-to-developers-through-model-api",
+        "what": "Meta released Muse Realtime Voice to developers through the Meta Model API via WebSockets.",
+        "why": "Provides direct developer access to a production speech-to-speech voice interface.",
+        "impact": "Test and integrate new real-time voice models."
+      },
+      {
+        "title": "Thinking Machines launches its real-time AI model in limited preview,\u2026",
+        "source": "techcrunch.com",
+        "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it",
+        "what": "Thinking Machines Lab launched a limited public preview web demo of its real-time AI model.",
+        "why": "Offers hands-on access to a brand new competitive real-time voice model architecture.",
+        "impact": "Try and benchmark competitor voice latency and quality."
+      },
+      {
+        "title": "OpenAI, Google, Meta, Anthropic Wage Voice AI Agent War: Working With\u2026",
+        "source": "finance.biggo.com",
+        "url": "https://finance.biggo.com/news/3dc42b0d-a1ab-491a-be9a-9c00b7040ecb",
+        "what": "Google DeepMind published model cards for Gemini Live 1 and Gemini Live Duplex 1.",
+        "why": "Exposes technical specifications for advanced multimodal voice and video processing.",
+        "impact": "Study architectural patterns for multimodal agents."
+      }
+    ]
+  }
+}
