@@ -1,0 +1,59 @@
+{
+  "date": "2026-12-19",
+  "beats": {
+    "AI": [
+      {
+        "title": "[AINews] Live Duplex AI from OpenAI, Google, and Thinking Machines, u\u2026",
+        "source": "Latent Space",
+        "url": "https://latent.space/p/ainews-gpt-live-1-2/",
+        "what": "OpenAI, Google, and Thinking Machines launched three new live interaction models in three days.",
+        "why": "Provides immediate access to cutting-edge real-time voice and duplex interaction capabilities.",
+        "impact": "Directly usable for building better voice agents"
+      },
+      {
+        "title": "The Battle for the Context Layer: Why Databricks Open-Sourced Unity O\u2026",
+        "source": "Latent Space",
+        "url": "https://latent.space/p/databricks-unity-ontology/",
+        "what": "Databricks open-sourced Unity Ontology as the context layer for enterprise Genie agents.",
+        "why": "Offers a new architectural pattern for managing context layers in agentic systems.",
+        "impact": "Improves data context handling for agents"
+      }
+    ],
+    "Design": [
+      {
+        "title": "OpenAI Skydive: The Good, the Bad, and the Ugly",
+        "source": "UX Planet",
+        "url": "https://uxplanet.org/openai-skydive-the-good-the-bad-and-the-ugly-f014d24a1637?source=rss----819cc2aaeee0---4",
+        "what": "OpenAI introduced Skydive, a desktop AI agent for Mac that controls your computer to complete tasks.",
+        "why": "It demonstrates new paradigms for OS-level AI interfaces beyond traditional chat windows.",
+        "impact": "Informs new interface patterns for your voice agent."
+      }
+    ],
+    "Voice AI": [
+      {
+        "title": "Introducing GPT-Live-1.2 with full-duplex video | OpenAI",
+        "source": "openai.com",
+        "url": "https://openai.com/index/introducing-gpt-live-1-2",
+        "what": "OpenAI released GPT-Live-1.2 featuring native full-duplex video and advanced natural voice support.",
+        "why": "It sets a new standard for multimodal real-time interaction capabilities in live voice agents.",
+        "impact": "Test out native video-audio integration in your voice agent architecture."
+      },
+      {
+        "title": "ChatGPT Voice Mode vs Claude: 50 Languages vs Video",
+        "source": "shattered.io",
+        "url": "https://shattered.io/chatgpt-voice-mode-vs-claude-voice-mode-50-languages-gpt-live-1-2-dec-19",
+        "what": "Anthropic updated Claude voice capabilities to support 50 languages and background document editing.",
+        "why": "It bridges conversational voice interaction directly with complex productivity task execution.",
+        "impact": "Incorporate multi-tasking workflows into your conversational UI designs."
+      },
+      {
+        "title": "10 AI chatbot apps for CarPlay",
+        "source": "9to5mac.com",
+        "url": "https://9to5mac.com/2026/12/18/ai-chatbot-apps-for-carplay",
+        "what": "Apple introduced native conversational voice app support in CarPlay via iOS 26.4.",
+        "why": "It opens a major new hands-free operating environment for automotive AI voice applications.",
+        "impact": "Optimize your voice agent for automotive ambient interaction patterns."
+      }
+    ]
+  }
+}
