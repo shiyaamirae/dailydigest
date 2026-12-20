@@ -1,0 +1,47 @@
+{
+  "date": "2026-12-20",
+  "beats": {
+    "AI": [
+      {
+        "title": "[AINews] Live Duplex AI from OpenAI, Google, and Thinking Machines, u\u2026",
+        "source": "Latent Space",
+        "url": "https://latent.space/p/ainews-gpt-live-1-2/",
+        "what": "OpenAI, Google, and Thinking Machines launched three new live interaction models in three days.",
+        "why": "Provides immediate access to cutting-edge real-time voice and duplex interaction capabilities.",
+        "impact": "Directly usable for building better voice agents"
+      },
+      {
+        "title": "The Battle for the Context Layer: Why Databricks Open-Sourced Unity O\u2026",
+        "source": "Latent Space",
+        "url": "https://latent.space/p/databricks-unity-ontology/",
+        "what": "Databricks open-sourced Unity Ontology as the context layer for enterprise Genie agents.",
+        "why": "Offers a new architectural pattern for managing context layers in agentic systems.",
+        "impact": "Improves data context handling for agents"
+      }
+    ],
+    "Design": [
+      {
+        "title": "OpenAI Skydive: The Good, the Bad, and the Ugly",
+        "source": "UX Planet",
+        "url": "https://uxplanet.org/openai-skydive-the-good-the-bad-and-the-ugly-f014d24a1637?source=rss----819cc2aaeee0---4",
+        "what": "OpenAI introduced Skydive, a desktop AI agent for Mac that controls your computer to complete tasks.",
+        "why": "It demonstrates new paradigms for OS-level AI interfaces beyond traditional chat windows.",
+        "impact": "Informs new interface patterns for your voice agent."
+      }
+    ],
+    "Voice AI": [
+      {
+        "title": "Inworld AI Releases Realtime STT-1.5: 58 ms Speech-to-Text at $0.10 a\u2026",
+        "source": "marktechpost.com",
+        "url": "https://www.marktechpost.com/2026/12/19/inworld-realtime-stt-1-5-speech-to-text",
+        "what": "Inworld AI released Realtime STT-1.5, a streaming speech-to-text model with a turn detector.",
+        "why": "It delivers 58 ms latency at $0.10 an hour, drastically reducing voice agent costs.",
+        "impact": "Integrate cheaper, faster STT into your voice stack"
+      }
+    ]
+  },
+  "carried_over": {
+    "AI": "2026-12-19",
+    "Design": "2026-12-19"
+  }
+}
