@@ -1,0 +1,70 @@
+{
+  "date": "2026-12-21",
+  "beats": {
+    "AI": [
+      {
+        "title": "[AINews] Live Duplex AI from OpenAI, Google, and Thinking Machines, u\u2026",
+        "source": "Latent Space",
+        "url": "https://latent.space/p/ainews-gpt-live-1-2/",
+        "what": "OpenAI, Google, and Thinking Machines launched three new live interaction models in three days.",
+        "why": "Provides immediate access to cutting-edge real-time voice and duplex interaction capabilities.",
+        "impact": "Directly usable for building better voice agents"
+      },
+      {
+        "title": "The Battle for the Context Layer: Why Databricks Open-Sourced Unity O\u2026",
+        "source": "Latent Space",
+        "url": "https://latent.space/p/databricks-unity-ontology/",
+        "what": "Databricks open-sourced Unity Ontology as the context layer for enterprise Genie agents.",
+        "why": "Offers a new architectural pattern for managing context layers in agentic systems.",
+        "impact": "Improves data context handling for agents"
+      }
+    ],
+    "Design": [
+      {
+        "title": "Speech is the next major frontier for UX and design",
+        "source": "UX Collective",
+        "url": "https://uxdesign.cc/speech-is-the-next-major-frontier-for-ux-and-design-4fd277226e94?source=rss----138adf9c44c---4",
+        "what": "UX Collective published an analysis on why speech is becoming the next major interface paradigm.",
+        "why": "It validates the shift toward conversational interfaces and auditory design patterns.",
+        "impact": "Directly informs your voice agent UX design."
+      },
+      {
+        "title": "How to engineer brand visual design",
+        "source": "UX Collective",
+        "url": "https://uxdesign.cc/how-to-engineer-brand-visual-design-28827d8fbff5?source=rss----138adf9c44c---4",
+        "what": "UX Collective explored how brand visual design rules can be embedded directly into generators.",
+        "why": "It shows how to maintain visual consistency when building with automated design systems.",
+        "impact": "Helps you automate UI asset generation."
+      }
+    ],
+    "Voice AI": [
+      {
+        "title": "What if your AI receptionist sounded so natural ...",
+        "source": "instagram.com",
+        "url": "https://www.instagram.com/reel/DhLO2sExu7W",
+        "what": "Ask Benny launched an AI-powered communications platform for small business call handling.",
+        "why": "Demonstrates real-world vertical integration of voice agents for booking and routing.",
+        "impact": "Inspiration for SMB voice UX"
+      },
+      {
+        "title": "That Dubai Page on Instagram: \"Etisalat UAE has launched two new conv\u2026",
+        "source": "instagram.com",
+        "url": "https://www.instagram.com/p/DhLEiVVjXs0",
+        "what": "Etisalat UAE rolled out conversational AI voice assistants Rashid and Noora for customer support.",
+        "why": "Shows enterprise-grade deployment patterns for natural voice interfaces.",
+        "impact": "Reference for enterprise support bots"
+      },
+      {
+        "title": "Part 1 of four linked calls with NORA AI UNSCRIPTED ...",
+        "source": "facebook.com",
+        "url": "https://www.facebook.com/skyesgems/posts/part-1-of-four-linked-calls-with-nora-ai-unscripted-conversation-link-in-the-com/29620947720880600",
+        "what": "Nuance Labs previewed its humanlike conversational AI chatbot NORA AI.",
+        "why": "Highlights ongoing improvements in conversational fluidity and human likeness.",
+        "impact": "Benchmark for conversational pacing"
+      }
+    ]
+  },
+  "carried_over": {
+    "AI": "2026-12-19"
+  }
+}
