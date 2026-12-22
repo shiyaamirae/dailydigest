@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-22",
+  "beats": {
+    "AI": [
+      {
+        "title": "[AINews] Live Duplex AI from OpenAI, Google, and Thinking Machines, u\u2026",
+        "source": "Latent Space",
+        "url": "https://latent.space/p/ainews-gpt-live-1-2/",
+        "what": "OpenAI, Google, and Thinking Machines launched three new live interaction models in three days.",
+        "why": "Provides immediate access to cutting-edge real-time voice and duplex interaction capabilities.",
+        "impact": "Directly usable for building better voice agents"
+      },
+      {
+        "title": "The Battle for the Context Layer: Why Databricks Open-Sourced Unity O\u2026",
+        "source": "Latent Space",
+        "url": "https://latent.space/p/databricks-unity-ontology/",
+        "what": "Databricks open-sourced Unity Ontology as the context layer for enterprise Genie agents.",
+        "why": "Offers a new architectural pattern for managing context layers in agentic systems.",
+        "impact": "Improves data context handling for agents"
+      }
+    ],
+    "Design": [
+      {
+        "title": "Anthropic Just Shipped 5 MASSIVE Claude Features",
+        "source": "UX Planet",
+        "url": "https://uxplanet.org/anthropic-just-shipped-5-massive-claude-features-3351ea79c77b?source=rss----819cc2aaeee0---4",
+        "what": "Anthropic shipped five major updates to Claude features including Claude Projects.",
+        "why": "These updates directly improve workflow tooling for solo AI builders.",
+        "impact": "Upgrade your prompt management and project organization."
+      },
+      {
+        "title": "Claude Projects 2.0: 6 Limitations You Need to Know",
+        "source": "UX Planet",
+        "url": "https://uxplanet.org/claude-projects-2-0-6-limitations-you-need-to-know-8bfafda32f68?source=rss----819cc2aaeee0---4",
+        "what": "Claude Projects received a complete redesign with six key limitations highlighted.",
+        "why": "Knowing constraints prevents wasted time when structuring AI workflows.",
+        "impact": "Optimize your context windows and project setups."
+      },
+      {
+        "title": "Ego, not AI, will be the downfall of the designer",
+        "source": "UX Collective",
+        "url": "https://uxdesign.cc/ego-not-ai-will-be-the-downfall-of-the-designer-25a307e4ca29?source=rss----138adf9c44c---4",
+        "what": "UX Collective published an analysis on how AI exposes ego issues in design.",
+        "why": "It reframes how designers must adapt to generative tools instead of resisting them.",
+        "impact": "Refine your mindset toward AI-generated UI."
+      }
+    ],
+    "Voice AI": [
+      {
+        "title": "Oleg Brovchenko | Video Director on Instagram: \"The new voice call fe\u2026",
+        "source": "instagram.com",
+        "url": "https://www.instagram.com/reel/DhOcrWDPk2B",
+        "what": "Claude Code released a new voice call feature enabling multi-hour spoken interactions.",
+        "why": "It introduces a novel hands-free interaction loop for coding workflows.",
+        "impact": "Test live voice pairing for coding"
+      }
+    ]
+  },
+  "carried_over": {
+    "AI": "2026-12-19"
+  }
+}
