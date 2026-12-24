@@ -1,0 +1,71 @@
+{
+  "date": "2026-12-24",
+  "beats": {
+    "AI": [
+      {
+        "title": "AttuneKV: Receiver-Aware KV-Cache Handoff for Efficient Multi-Agent I\u2026",
+        "source": "arXiv",
+        "url": "https://arxiv.org/abs/2612.37607v1",
+        "what": "AttuneKV introduces receiver-aware KV-cache handoff for multi-agent inference systems.",
+        "why": "It reduces redundant prefilling when transferring context between cooperating agents.",
+        "impact": "Speeds up multi-agent voice agent backends."
+      },
+      {
+        "title": "Learning What to Remember: Dedicated Memory Writers for Long-Term AI\u2026",
+        "source": "arXiv",
+        "url": "https://arxiv.org/abs/2612.37536v1",
+        "what": "MemoraX-Text-Writer introduces dedicated memory writers for long-term AI agents.",
+        "why": "It improves information completeness and structural consistency over prompt-based memory.",
+        "impact": "Provides a robust architecture for long-context voice agents."
+      },
+      {
+        "title": "Bringing real-time security oversight to AI agents",
+        "source": "Google DeepMind",
+        "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+        "what": "Google DeepMind deployed an early built-in security oversight agent for AI agents.",
+        "why": "It offers real-time security monitoring for autonomous agent interactions.",
+        "impact": "Guides production safety guardrails for agentic systems."
+      }
+    ],
+    "Design": [
+      {
+        "title": "I Tested Opus 5.6. What You Need to Know.",
+        "source": "UX Planet",
+        "url": "https://uxplanet.org/i-tested-opus-5-6-what-you-need-to-know-b970de348650?source=rss----819cc2aaeee0---4",
+        "what": "UX Planet published a hands-on review of the new Claude model, Opus 5.6.",
+        "why": "New model capabilities directly affect prompt engineering and agent development workflows.",
+        "impact": "Test Opus 5.6 on voice agent logic."
+      },
+      {
+        "title": "The year AI made us rethink what designers actually do",
+        "source": "UX Collective",
+        "url": "https://uxdesign.cc/design-wrapped-2026-the-year-ai-made-us-rethink-what-designers-actually-do-90dae56edefe?source=rss----138adf9c44c---4",
+        "what": "UX Collective published a year-in-review on how AI is reshaping designer roles and craft.",
+        "why": "Helps solo AI builders understand shifting industry standards and interface expectations.",
+        "impact": "Refine solo product design workflows."
+      },
+      {
+        "title": "Good enough for whom?",
+        "source": "UX Collective",
+        "url": "https://uxdesign.cc/good-enough-for-whom-bdfeab70dd3a?source=rss----138adf9c44c---4",
+        "what": "UX Collective published an essay on how users measure quality against their past baselines.",
+        "why": "Provides a useful product mindset for evaluating new AI UX features against legacy tools.",
+        "impact": "Benchmark voice UX against old habits."
+      }
+    ],
+    "Voice AI": [
+      {
+        "title": "Oleg Brovchenko | Video Director on Instagram: \"The new voice call fe\u2026",
+        "source": "instagram.com",
+        "url": "https://www.instagram.com/reel/DhOcrWDPk2B",
+        "what": "Claude Code released a new voice call feature enabling multi-hour spoken interactions.",
+        "why": "It introduces a novel hands-free interaction loop for coding workflows.",
+        "impact": "Test live voice pairing for coding"
+      }
+    ]
+  },
+  "carried_over": {
+    "AI": "2026-12-23",
+    "Voice AI": "2026-12-22"
+  }
+}
