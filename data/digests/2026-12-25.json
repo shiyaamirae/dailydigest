@@ -1,0 +1,75 @@
+{
+  "date": "2026-12-25",
+  "beats": {
+    "AI": [
+      {
+        "title": "DuplexOne: Real-Time Tool and Computer Use with a Single Full-Duplex\u2026",
+        "source": "arXiv",
+        "url": "https://arxiv.org/abs/2612.40869v1",
+        "what": "DuplexOne introduces a single full-duplex policy for real-time tool and computer use.",
+        "why": "It bridges low-latency voice interaction with active tool and GUI control in one model.",
+        "impact": "Directly applicable to building responsive voice agents."
+      },
+      {
+        "title": "SherryOmni: How Far Can One GPU Take You? Parameter-Efficient Adaptat\u2026",
+        "source": "arXiv",
+        "url": "https://arxiv.org/abs/2612.40932v1",
+        "what": "SherryOmni adapts Qwen4 for spoken dialogue, processing continuous speech on one GPU.",
+        "why": "It shows how to parameter-efficiently train native audio reasoning without transcribing first.",
+        "impact": "Provides a pattern for handling real-time audio input locally."
+      },
+      {
+        "title": "DualGate: Early Stopping for Reasoning Language Models via Selective\u2026",
+        "source": "arXiv",
+        "url": "https://arxiv.org/abs/2612.41054v1",
+        "what": "DualGate uses selective KV cache probing for early stopping in reasoning language models.",
+        "why": "It cuts generation overhead by halting thinking once answers stabilize without extra trials.",
+        "impact": "Useful for optimizing latency and inference costs in local agents."
+      }
+    ],
+    "Design": [
+      {
+        "title": "Claude Code\u2019s Creator Just Shared How He ACTUALLY Uses It",
+        "source": "UX Planet",
+        "url": "https://uxplanet.org/claude-codes-creator-just-shared-how-he-actually-uses-it-3893cb4d74c0?source=rss----819cc2aaeee0---4",
+        "what": "Boris Cherny, creator of Claude Code, shared practical tips on how he uses the tool effectively.",
+        "why": "It offers direct workflow insights from the builder of a leading AI development tool.",
+        "impact": "Improves your solo AI coding setup"
+      },
+      {
+        "title": "From glossy buttons to Liquid Glass",
+        "source": "UX Collective",
+        "url": "https://uxdesign.cc/from-glossy-buttons-to-liquid-glass-2ea4569e587d?source=rss----138adf9c44c---4",
+        "what": "Apple updated its Human Interface Guidelines with new features specifically for the iPhone Duo.",
+        "why": "Keeping current on platform UI standards helps ensure your voice agent's companion UI feels native.",
+        "impact": "Guides modern companion UI design"
+      }
+    ],
+    "Voice AI": [
+      {
+        "title": "Artificial Intelligence - AI Update, December 24, 2026: AI News and V\u2026",
+        "source": "marketingprofs.com",
+        "url": "https://www.marketingprofs.com/opinions/2026/56528/ai-update-december-24-2026-ai-news-and-views-from-the-past-week",
+        "what": "Thinking Machines Lab released Inkling Interaction, a model that simultaneously listens, speaks, and processes live video.",
+        "why": "It enables multi-modal real-time execution, moving voice agents beyond simple audio loops into complex task collaboration.",
+        "impact": "Informs architecture for multimodal agent design."
+      },
+      {
+        "title": "Korean app clones star teachers' voices with AI - Voice Over Herald",
+        "source": "voiceoverherald.com",
+        "url": "https://www.voiceoverherald.com/weavers-brain-ai-clone-star-teachers-voices-toeic-app",
+        "what": "A Korean test-prep app introduced hyper-realistic AI voice clones of star teachers to deliver personalized audio feedback.",
+        "why": "Demonstrates domain-specific affective voice design in production edtech applications.",
+        "impact": "Sparks ideas for expressive persona design."
+      },
+      {
+        "title": "OpenAI releases bizarre images created by AI bots that got married an\u2026",
+        "source": "nypost.com",
+        "url": "https://nypost.com/2026/12/24/business/openai-releases-bizarre-images-created-by-ai-bots-that-got-married-and-had-a-daughter",
+        "what": "OpenAI detailed new voice tract simulation techniques used to generate singing voices in advanced AI models.",
+        "why": "Advances the state of synthetic vocal tract modeling beyond standard text-to-speech pipelines.",
+        "impact": "Provides technical clues for emotional voice synthesis."
+      }
+    ]
+  }
+}
