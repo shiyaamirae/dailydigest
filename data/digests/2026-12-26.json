@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-26",
+  "beats": {
+    "AI": [
+      {
+        "title": "Freefall: Free Open-Source OpenAI Skydive Alternative",
+        "source": "shattered.io",
+        "url": "https://shattered.io/freefall-free-open-source-openai-skydive-alternative-under-24-hours-dec-26",
+        "what": "Freefall launched as a free open-source drop-in alternative to OpenAI Skydive.",
+        "why": "It provides immediate access to new open-source capabilities without proprietary locks.",
+        "impact": "Test and integrate new open-source tooling directly."
+      },
+      {
+        "title": "Missouri turns to AI to sort out Medicaid paperwork as new work requi\u2026",
+        "source": "kcur.org",
+        "url": "https://www.kcur.org/health/2026-12-26/missouri-turns-to-ai-to-sort-out-medicaid-paperwork-as-new-work-requirements-kick-in",
+        "what": "Missouri deployed Hyperscience machine learning models to process Medicaid paperwork.",
+        "why": "It showcases practical government deployment of document extraction automation at scale.",
+        "impact": "Study enterprise workflow automation patterns."
+      },
+      {
+        "title": "PaperCut says AI-built attacks are hitting print servers, with no fix\u2026",
+        "source": "thenextweb.com",
+        "url": "https://thenextweb.com/news/papercut-print-servers-ai-attacks-anthropic-patch",
+        "what": "Security warnings highlight active AI-built cyberattacks hitting enterprise print servers.",
+        "why": "It demonstrates real-world threat vectors driven by autonomous generation.",
+        "impact": "Audit agent infrastructure for security vulnerabilities."
+      }
+    ],
+    "Design": [
+      {
+        "title": "I Tested Opus 5.6 at Every Effort Level for UI Design",
+        "source": "UX Planet",
+        "url": "https://uxplanet.org/i-tested-opus-5-6-at-every-effort-level-for-ui-design-a59e602f76a4?source=rss----819cc2aaeee0---4",
+        "what": "Opus 5.6 was tested across various effort levels to see its impact on UI design quality.",
+        "why": "It shows how parameter tuning directly affects AI-generated interface output.",
+        "impact": "Optimize prompt parameters for UI generation"
+      },
+      {
+        "title": "Human-led is a losing brand",
+        "source": "UX Collective",
+        "url": "https://uxdesign.cc/human-led-is-a-losing-brand-85f27e10cbf8?source=rss----138adf9c44c---4",
+        "what": "An exploration of how human-led design holds value as clients build their own AI prototypes.",
+        "why": "It highlights the shifting role of professional designers when tools get competent.",
+        "impact": "Refine your unique value proposition"
+      },
+      {
+        "title": "A product manager\u2019s 24 reflections on 2026",
+        "source": "UX Collective",
+        "url": "https://uxdesign.cc/a-product-managers-24-reflections-on-2026-7f9a01c1eadd?source=rss----138adf9c44c---4",
+        "what": "A product manager shares 24 reflections on harness engineering, swarms, and agentic workflows.",
+        "why": "It offers a realistic look at building products solo using advanced AI tooling.",
+        "impact": "Adopt modern solo-builder strategies"
+      }
+    ],
+    "Voice AI": [
+      {
+        "title": "Build vs. Buy Enterprise AI Agents for Customer Service",
+        "source": "Rasa",
+        "url": "https://rasa.com/blog/build-vs-buy-ai-agents",
+        "what": "Rasa released an analysis on building versus buying enterprise AI customer service agents.",
+        "why": "It provides architectural trade-offs for deploying conversational AI systems in production.",
+        "impact": "Informs my agent architecture decisions"
+      }
+    ]
+  }
+}
