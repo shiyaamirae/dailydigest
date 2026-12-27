@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-27",
+  "beats": {
+    "AI": [
+      {
+        "title": "Do AI Models Know When They\u2019re Cheating? \u2014 Daniel Balsam, Goodfire CTO",
+        "source": "Latent Space",
+        "url": "https://latent.space/p/goodfire-2/",
+        "what": "Goodfire CTO Daniel Balsam explores whether AI models know when they are cheating.",
+        "why": "Understanding model alignment and deception patterns helps builders design safer agent architectures.",
+        "impact": "Improves agent reliability"
+      }
+    ],
+    "Design": [
+      {
+        "title": "Figma: \"The AI Era Is a Collaboration Game\" \u2014 Expanding Beyond Design\u2026",
+        "source": "finance.biggo.com",
+        "url": "https://finance.biggo.com/news/9c0e104e-5543-4ac9-b2b8-4cb9bca09242",
+        "what": "Figma is expanding beyond pure design into a collaborative development platform tailored for the AI era.",
+        "why": "It signals a shift in how design artifacts transition directly into coded features without traditional handoffs.",
+        "impact": "Streamlines solo AI builder workflows from concept to code."
+      },
+      {
+        "title": "Figma expands beyond design, bets on collaboration in AI era - CHOSUN\u2026",
+        "source": "biz.chosun.com",
+        "url": "https://biz.chosun.com/en/en-it/2026/12/27/43W3VN3TFBGPRDMNYYR7MBPORQ",
+        "what": "Figma's leadership detailed new developer-focused features at an APAC briefing in Seoul.",
+        "why": "Highlights upcoming toolsets aimed at bridging the gap between interface layout and implementation.",
+        "impact": "Provides early insight into evolving interface design tools."
+      },
+      {
+        "title": "Best of Product Hunt: December 27, 2026 | Product Hunt",
+        "source": "producthunt.com",
+        "url": "https://www.producthunt.com/leaderboard/daily/2026/12/27",
+        "what": "Product Hunt released its daily roundup featuring new AI dictation and workflow automation tools.",
+        "why": "Directly surfaces newly launched software that can be immediately tested and integrated into a stack.",
+        "impact": "Uncovers practical voice and workflow tools to try immediately."
+      }
+    ],
+    "Voice AI": [
+      {
+        "title": "Power Pages Meets AI Agents! | Integrate Copilot Studio into Your Por\u2026",
+        "source": "youtube.com",
+        "url": "https://www.youtube.com/watch?v=Q05qsdaG7l8",
+        "what": "Microsoft integrated Copilot Studio into Power Pages for web portal conversational AI agents.",
+        "why": "Provides a practical pattern for embedding functional conversational agents into user interfaces.",
+        "impact": "New UX patterns for web agents"
+      },
+      {
+        "title": "Medusa Launches Planning Agent, a Conversational AI Media Planner",
+        "source": "markets.financialcontent.com",
+        "url": "https://markets.financialcontent.com/borgernewsherald/article/newsfile-2026-12-27-medusa-launches-planning-agent-a-conversational-ai-media-planner",
+        "what": "Medusa launched Planning Agent, a conversational AI tool designed for media research and planning.",
+        "why": "Demonstrates domain-specific workflow automation via conversational agents.",
+        "impact": "Inspiration for workflow agents"
+      },
+      {
+        "title": "German voice actors challenge Netflix over AI voice cloning",
+        "source": "emergent.sh",
+        "url": "https://emergent.sh/news/german-voice-actors-challenge-netflix-ai-voice-cloning",
+        "what": "German dubbing actors went on strike against Netflix over AI voice cloning contract clauses.",
+        "why": "Highlights crucial legal, ethical, and talent hurdles in voice AI production pipelines.",
+        "impact": "Informs voice cloning compliance"
+      }
+    ]
+  }
+}
