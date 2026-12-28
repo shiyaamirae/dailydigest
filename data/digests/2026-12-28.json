@@ -1,0 +1,70 @@
+{
+  "date": "2026-12-28",
+  "beats": {
+    "AI": [
+      {
+        "title": "Dedicated cryptanalysis safeguards for Gemini",
+        "source": "Google DeepMind",
+        "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+        "what": "Google DeepMind introduced dedicated cryptanalysis safeguards for Gemini models.",
+        "why": "It sets new security standards for protecting sensitive cryptographic workflows.",
+        "impact": "Implements better safety guardrails for security-focused AI apps."
+      }
+    ],
+    "Design": [
+      {
+        "title": "Figma: \"The AI Era Is a Collaboration Game\" \u2014 Expanding Beyond Design\u2026",
+        "source": "finance.biggo.com",
+        "url": "https://finance.biggo.com/news/9c0e104e-5543-4ac9-b2b8-4cb9bca09242",
+        "what": "Figma is expanding beyond pure design into a collaborative development platform tailored for the AI era.",
+        "why": "It signals a shift in how design artifacts transition directly into coded features without traditional handoffs.",
+        "impact": "Streamlines solo AI builder workflows from concept to code."
+      },
+      {
+        "title": "Figma expands beyond design, bets on collaboration in AI era - CHOSUN\u2026",
+        "source": "biz.chosun.com",
+        "url": "https://biz.chosun.com/en/en-it/2026/12/27/43W3VN3TFBGPRDMNYYR7MBPORQ",
+        "what": "Figma's leadership detailed new developer-focused features at an APAC briefing in Seoul.",
+        "why": "Highlights upcoming toolsets aimed at bridging the gap between interface layout and implementation.",
+        "impact": "Provides early insight into evolving interface design tools."
+      },
+      {
+        "title": "Best of Product Hunt: December 27, 2026 | Product Hunt",
+        "source": "producthunt.com",
+        "url": "https://www.producthunt.com/leaderboard/daily/2026/12/27",
+        "what": "Product Hunt released its daily roundup featuring new AI dictation and workflow automation tools.",
+        "why": "Directly surfaces newly launched software that can be immediately tested and integrated into a stack.",
+        "impact": "Uncovers practical voice and workflow tools to try immediately."
+      }
+    ],
+    "Voice AI": [
+      {
+        "title": "Microsoft Removes Mico From Copilot Voice but Keeps AI Tutor in Learn\u2026",
+        "source": "windowsforum.com",
+        "url": "https://windowsforum.com/news/microsoft-removes-mico-from-copilot-voice-but-keeps-ai-tutor-in-learn-live.458754",
+        "what": "Microsoft removed the Mico persona from Copilot Voice while retaining it for educational tutoring.",
+        "why": "It highlights lessons learned about conversational expressiveness and user interaction design.",
+        "impact": "Informs persona design and expressiveness tradeoffs."
+      },
+      {
+        "title": "What is Conversational IVR?",
+        "source": "helo.ai",
+        "url": "https://helo.ai/resources/glossary/conversational-ivr",
+        "what": "A deep dive into conversational IVR explores handling real user interruptions and complex language.",
+        "why": "Traditional IVR rigidity is giving way to unstructured, natural multi-turn voice workflows.",
+        "impact": "Provides patterns for building robust voice IVR agents."
+      },
+      {
+        "title": "iOS 27.4 Beta 2 Release Date: Expected January 2027 - WinCentral",
+        "source": "thewincentral.com",
+        "url": "https://thewincentral.com/ios-27-4-beta-2-release-date-features",
+        "what": "Apple prepared iOS 27.4 Beta 2 featuring expanded Siri AI voice customization capabilities.",
+        "why": "It expands native OS-level voice agent integration and user-facing customization options.",
+        "impact": "Guides platform-level Siri voice integration strategies."
+      }
+    ]
+  },
+  "carried_over": {
+    "Design": "2026-12-27"
+  }
+}
