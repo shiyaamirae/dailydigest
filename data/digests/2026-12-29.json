@@ -1,0 +1,71 @@
+{
+  "date": "2026-12-29",
+  "beats": {
+    "AI": [
+      {
+        "title": "Dedicated cryptanalysis safeguards for Gemini",
+        "source": "Google DeepMind",
+        "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+        "what": "Google DeepMind introduced dedicated cryptanalysis safeguards for Gemini models.",
+        "why": "It sets new security standards for protecting sensitive cryptographic workflows.",
+        "impact": "Implements better safety guardrails for security-focused AI apps."
+      }
+    ],
+    "Design": [
+      {
+        "title": "10 Plugins That Will 10x Your Claude",
+        "source": "UX Planet",
+        "url": "https://uxplanet.org/10-plugins-that-will-10x-your-claude-b6003a31b6f6?source=rss----819cc2aaeee0---4",
+        "what": "A list of 10 plugins has been released to extend the capabilities of Claude models and Claude Code.",
+        "why": "It introduces new tooling to supercharge development workflows directly inside your builder stack.",
+        "impact": "Accelerates your solo development speed"
+      },
+      {
+        "title": "I wrote my own AI syllabus. Here\u2019s what the second half taught me.",
+        "source": "UX Collective",
+        "url": "https://uxdesign.cc/i-wrote-my-own-ai-syllabus-heres-what-the-second-half-taught-me-a07173be3b2d?source=rss----138adf9c44c---4",
+        "what": "A practitioner shares lessons learned from designing a self-directed AI syllabus covering evals and live demos.",
+        "why": "It offers a structured approach to mastering modern AI evaluation techniques and implementation patterns.",
+        "impact": "Improves your agent testing rigor"
+      },
+      {
+        "title": "Decoding the future: the evolution of human experience",
+        "source": "UX Collective",
+        "url": "https://uxdesign.cc/decoding-the-future-the-evolution-of-human-experience-8f37310356b5?source=rss----138adf9c44c---4",
+        "what": "UX Collective explores the evolution of human experience driven by ubiquitous AI intelligence in 2026.",
+        "why": "It provides a macro perspective on where the interface paradigm is heading beyond standard screens.",
+        "impact": "Informs voice agent UX strategy"
+      }
+    ],
+    "Voice AI": [
+      {
+        "title": "Microsoft Removes Mico From Copilot Voice but Keeps AI Tutor in Learn\u2026",
+        "source": "windowsforum.com",
+        "url": "https://windowsforum.com/news/microsoft-removes-mico-from-copilot-voice-but-keeps-ai-tutor-in-learn-live.458754",
+        "what": "Microsoft removed the Mico persona from Copilot Voice while retaining it for educational tutoring.",
+        "why": "It highlights lessons learned about conversational expressiveness and user interaction design.",
+        "impact": "Informs persona design and expressiveness tradeoffs."
+      },
+      {
+        "title": "What is Conversational IVR?",
+        "source": "helo.ai",
+        "url": "https://helo.ai/resources/glossary/conversational-ivr",
+        "what": "A deep dive into conversational IVR explores handling real user interruptions and complex language.",
+        "why": "Traditional IVR rigidity is giving way to unstructured, natural multi-turn voice workflows.",
+        "impact": "Provides patterns for building robust voice IVR agents."
+      },
+      {
+        "title": "iOS 27.4 Beta 2 Release Date: Expected January 2027 - WinCentral",
+        "source": "thewincentral.com",
+        "url": "https://thewincentral.com/ios-27-4-beta-2-release-date-features",
+        "what": "Apple prepared iOS 27.4 Beta 2 featuring expanded Siri AI voice customization capabilities.",
+        "why": "It expands native OS-level voice agent integration and user-facing customization options.",
+        "impact": "Guides platform-level Siri voice integration strategies."
+      }
+    ]
+  },
+  "carried_over": {
+    "AI": "2026-12-28",
+    "Voice AI": "2026-12-28"
+  }
+}
