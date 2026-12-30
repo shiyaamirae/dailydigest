@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-30",
+  "beats": {
+    "AI": [
+      {
+        "title": "Dedicated cryptanalysis safeguards for Gemini",
+        "source": "Google DeepMind",
+        "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+        "what": "Google DeepMind introduced dedicated cryptanalysis safeguards for Gemini models.",
+        "why": "It sets new security standards for protecting sensitive cryptographic workflows.",
+        "impact": "Implements better safety guardrails for security-focused AI apps."
+      }
+    ],
+    "Design": [
+      {
+        "title": "8 Tips to Level Up Your Claude Designs",
+        "source": "UX Planet",
+        "url": "https://uxplanet.org/8-tips-to-level-up-your-claude-designs-675e4c61710d?source=rss----819cc2aaeee0---4",
+        "what": "UX Planet published practical tips to level up your designs using the latest Claude AI models.",
+        "why": "It offers direct, hands-on techniques to produce more sophisticated interfaces with modern AI tools.",
+        "impact": "Improves your own AI-generated UI outputs"
+      },
+      {
+        "title": "One of your most valuable design skills is explaining what you reject\u2026",
+        "source": "UX Collective",
+        "url": "https://uxdesign.cc/one-of-your-most-valuable-design-skills-is-explaining-what-you-rejected-40fc0798c884?source=rss----138adf9c44c---4",
+        "what": "UX Collective published an essay on why explaining your rejected design ideas is a valuable skill.",
+        "why": "Articulating design trade-offs helps solo builders maintain clarity and intentionality in single-person workflows.",
+        "impact": "Refines solo decision-making"
+      }
+    ],
+    "Voice AI": [
+      {
+        "title": "MiniCPM-o 5.5 Launches as AI That Talks, Sees and Uses Tools at Once",
+        "source": "pasqualepillitteri.it",
+        "url": "https://pasqualepillitteri.it/en/news/49613/minicpm-o-5-5-full-duplex-voice-model-tools",
+        "what": "OpenBMB released MiniCPM-o 5.5, a 35B model that talks, watches, and uses tools.",
+        "why": "It brings multimodal vision-voice-agent capabilities into an open-weights model you can test.",
+        "impact": "Evaluate for multi-modal agent design"
+      },
+      {
+        "title": "LLaDA3.0-Live: voice AI benchmarks, hardware and license - i10X News",
+        "source": "i10x.ai",
+        "url": "https://i10x.ai/news/llada3-0-live-voice-model-hardware-benchmarks-license",
+        "what": "Inclusion AI launched LLaDA3.0-Live, a voice model that listens while speaking and multitasks.",
+        "why": "It runs on your own hardware, avoiding per-minute API fees for streaming interruption handling.",
+        "impact": "Test self-hosted low-latency voice"
+      }
+    ]
+  },
+  "carried_over": {
+    "AI": "2026-12-28"
+  }
+}
