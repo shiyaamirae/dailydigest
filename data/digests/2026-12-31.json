@@ -1,0 +1,59 @@
+{
+  "date": "2026-12-31",
+  "beats": {
+    "AI": [
+      {
+        "title": "SkyCUA: Towards Real-Time Computer-Use Agents",
+        "source": "arXiv",
+        "url": "https://arxiv.org/abs/2612.48821v1",
+        "what": "SkyCUA introduces a dual-speed framework for real-time computer-use agents.",
+        "why": "It decouples direct action prediction from explicit reasoning to reduce latency.",
+        "impact": "Build faster UI agents"
+      },
+      {
+        "title": "GGUFlash: An Inference Engine for Fast, Lossless Speculative Decoding\u2026",
+        "source": "arXiv",
+        "url": "https://arxiv.org/abs/2612.48743v1",
+        "what": "GGUFlash is an inference engine for lossless speculative decoding of GGUF LLMs.",
+        "why": "It speeds up single-stream autoregressive decoding on quantized checkpoints.",
+        "impact": "Optimize local inference"
+      },
+      {
+        "title": "Listen Deep, Speak Fast: Folding Looped Language Models for Full-Dupl\u2026",
+        "source": "arXiv",
+        "url": "https://arxiv.org/abs/2612.48807v1",
+        "what": "Researchers propose folding looped language models for full-duplex spoken dialogue.",
+        "why": "It enables deep latent reasoning in real-time conversational voice agents.",
+        "impact": "Upgrade voice agent architecture"
+      }
+    ],
+    "Design": [
+      {
+        "title": "Beyond the interface: how AI is rewriting UX",
+        "source": "UX Collective",
+        "url": "https://uxdesign.cc/beyond-the-interface-how-ai-is-rewriting-ux-df8110a2cfc0?source=rss----138adf9c44c---4",
+        "what": "UX Collective explored how AI is shifting design from structure-based navigation to intent-driven workflows.",
+        "why": "It directly addresses the emerging post-interface interaction paradigm for AI-first products.",
+        "impact": "Informs how you architect voice interaction patterns."
+      },
+      {
+        "title": "Designing for intentionality in the post-interface era",
+        "source": "UX Collective",
+        "url": "https://uxdesign.cc/designing-for-intentionality-in-the-post-interface-era-3d69110eed15?source=rss----138adf9c44c---4",
+        "what": "UX Collective examined how to design for user intentionality in the emerging post-interface era.",
+        "why": "As software stops waiting for explicit clicks, designers must adapt their core methodologies.",
+        "impact": "Guides proactive agent design choices."
+      }
+    ],
+    "Voice AI": [
+      {
+        "title": "Which hospital phone calls can AI automate? A guide for regional hosp\u2026",
+        "source": "Rasa",
+        "url": "https://rasa.com/blog/hospital-phone-calls-ai-can-automate",
+        "what": "Rasa published a guide on automating hospital phone calls with AI for regional healthcare.",
+        "why": "It offers practical workflow patterns for vertical-specific voice agent deployments.",
+        "impact": "Informs design patterns for healthcare voice bots."
+      }
+    ]
+  }
+}
