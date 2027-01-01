@@ -1,0 +1,78 @@
+{
+  "date": "2027-01-01",
+  "beats": {
+    "AI": [
+      {
+        "title": "DuplexBridge: Enabling Full-Duplex GUI Interaction with Turn-Based La\u2026",
+        "source": "arXiv",
+        "url": "https://arxiv.org/abs/2612.50494v1",
+        "what": "DuplexBridge enables full-duplex GUI interaction for turn-based large multimodal models.",
+        "why": "It removes turn-taking latency bottlenecks in real-time voice and GUI agent loops.",
+        "impact": "Improves real-time voice agent responsiveness"
+      },
+      {
+        "title": "Retrieve, Expand, Decide: A Modular Design Framework for Long-Term Me\u2026",
+        "source": "arXiv",
+        "url": "https://arxiv.org/abs/2612.51072v1",
+        "what": "RED is a modular design framework partitioning memory access for long-term memory systems.",
+        "why": "It standardizes how long-term memory systems handle diverse retrieval and storage inputs.",
+        "impact": "Better state management for voice agents"
+      },
+      {
+        "title": "PAREX: Gold-Free Answer-Preserving Early Exit for Reasoning Models",
+        "source": "arXiv",
+        "url": "https://arxiv.org/abs/2612.50363v1",
+        "what": "PAREX offers a gold-free, answer-preserving early-exit method for large reasoning models.",
+        "why": "It eliminates redundant compute in long chain-of-thought traces during serving.",
+        "impact": "Cuts inference latency and token costs"
+      }
+    ],
+    "Design": [
+      {
+        "title": "Beyond the interface: how AI is rewriting UX",
+        "source": "UX Collective",
+        "url": "https://uxdesign.cc/beyond-the-interface-how-ai-is-rewriting-ux-df8110a2cfc0?source=rss----138adf9c44c---4",
+        "what": "UX Collective explored how AI is shifting design from structure-based navigation to intent-driven workflows.",
+        "why": "It directly addresses the emerging post-interface interaction paradigm for AI-first products.",
+        "impact": "Informs how you architect voice interaction patterns."
+      },
+      {
+        "title": "Designing for intentionality in the post-interface era",
+        "source": "UX Collective",
+        "url": "https://uxdesign.cc/designing-for-intentionality-in-the-post-interface-era-3d69110eed15?source=rss----138adf9c44c---4",
+        "what": "UX Collective examined how to design for user intentionality in the emerging post-interface era.",
+        "why": "As software stops waiting for explicit clicks, designers must adapt their core methodologies.",
+        "impact": "Guides proactive agent design choices."
+      }
+    ],
+    "Voice AI": [
+      {
+        "title": "OpenBMB opens MiniCPM-o 5.5 for local voice agents | OpenTools",
+        "source": "opentools.ai",
+        "url": "https://opentools.ai/news/openbmb-minicpm-o-5-5-open-weights-local-setup",
+        "what": "OpenBMB released MiniCPM-o 5.5 open-source weights under Apache 2.0.",
+        "why": "It enables building local, multi-modal voice agents with vision and tool use.",
+        "impact": "Test and deploy local multimodal voice agents."
+      },
+      {
+        "title": "Agora Removes Barriers to Scalable Voice AI Agents | Manila Standard",
+        "source": "manilastandard.net",
+        "url": "https://manilastandard.net/spotlight/agora-removes-barriers-to-scalable-voice-ai-agents",
+        "what": "Agora launched SDRTN-powered agents to reduce voice AI latency and scaling hurdles.",
+        "why": "It addresses critical production bottlenecks for real-time conversational agents.",
+        "impact": "Build scalable, low-latency production voice features."
+      },
+      {
+        "title": "ConvoZen Highlights Multilingual AI Voice Agent Growth in India - The\u2026",
+        "source": "tribuneindia.com",
+        "url": "https://www.tribuneindia.com/news/business/convozen-highlights-multilingual-ai-voice-agent-growth-in-india",
+        "what": "ConvoZen highlighted the rapid growth of code-switching voice agents in India.",
+        "why": "It underscores the necessity of handling mixed-language input in voice design.",
+        "impact": "Design multilingual code-switching support."
+      }
+    ]
+  },
+  "carried_over": {
+    "Design": "2026-12-31"
+  }
+}
