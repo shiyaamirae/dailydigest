@@ -1,0 +1,70 @@
+{
+  "date": "2027-01-02",
+  "beats": {
+    "AI": [
+      {
+        "title": "DuplexBridge: Enabling Full-Duplex GUI Interaction with Turn-Based La\u2026",
+        "source": "arXiv",
+        "url": "https://arxiv.org/abs/2612.50494v1",
+        "what": "DuplexBridge enables full-duplex GUI interaction for turn-based large multimodal models.",
+        "why": "It removes turn-taking latency bottlenecks in real-time voice and GUI agent loops.",
+        "impact": "Improves real-time voice agent responsiveness"
+      },
+      {
+        "title": "Retrieve, Expand, Decide: A Modular Design Framework for Long-Term Me\u2026",
+        "source": "arXiv",
+        "url": "https://arxiv.org/abs/2612.51072v1",
+        "what": "RED is a modular design framework partitioning memory access for long-term memory systems.",
+        "why": "It standardizes how long-term memory systems handle diverse retrieval and storage inputs.",
+        "impact": "Better state management for voice agents"
+      },
+      {
+        "title": "PAREX: Gold-Free Answer-Preserving Early Exit for Reasoning Models",
+        "source": "arXiv",
+        "url": "https://arxiv.org/abs/2612.50363v1",
+        "what": "PAREX offers a gold-free, answer-preserving early-exit method for large reasoning models.",
+        "why": "It eliminates redundant compute in long chain-of-thought traces during serving.",
+        "impact": "Cuts inference latency and token costs"
+      }
+    ],
+    "Design": [
+      {
+        "title": "Authenticity is nice until it becomes inconvenient",
+        "source": "UX Collective",
+        "url": "https://uxdesign.cc/authenticity-is-nice-until-it-becomes-inconvenient-e970b829b8d3?source=rss----138adf9c44c---4",
+        "what": "UX Collective explores the practical appeal of artificiality and growing acceptance of AI-generated design.",
+        "why": "It validates shifting industry attitudes toward AI-native design aesthetics for modern builders.",
+        "impact": "Guides UI choices for AI products"
+      }
+    ],
+    "Voice AI": [
+      {
+        "title": "Gamma and PolyAI Bring Carrier-Hosted Voice Agents to Microsoft Teams\u2026",
+        "source": "windowsforum.com",
+        "url": "https://windowsforum.com/news/gamma-and-polyai-bring-carrier-hosted-voice-agents-to-microsoft-teams-and-contact-centers.459522?amp=1",
+        "what": "Gamma and PolyAI launched carrier-hosted voice agents for Microsoft Teams and enterprise contact centers.",
+        "why": "It bypasses traditional rip-and-replace deployments by integrating voice directly into telecom networks.",
+        "impact": "New architecture patterns for enterprise voice deployment."
+      },
+      {
+        "title": "The Voice AI Agency Stack in 2027: AI Voice Agent Platform, Client Po\u2026",
+        "source": "techbullion.com",
+        "url": "https://techbullion.com/the-voice-ai-agency-stack-in-2027-ai-voice-agent-platform-client-portal-and-billing",
+        "what": "TechBullion published a breakdown of the modern three-layer voice AI agency software stack for 2027.",
+        "why": "It maps out the integration layer between agent platforms, white-label client portals, and billing systems.",
+        "impact": "Blueprint for structuring your agency tech stack."
+      },
+      {
+        "title": "Pixel's Gemini Call Screen tested: Scammers gave up in seconds",
+        "source": "androidauthority.com",
+        "url": "https://www.androidauthority.com/pixel-gemini-call-screen-testing-3746951",
+        "what": "Google supercharged Pixel Call Screen with Gemini to create a conversational spam-blocking assistant.",
+        "why": "It demonstrates advanced, real-world low-latency conversational handling for phone interfaces.",
+        "impact": "UX benchmark for interactive real-time phone agents."
+      }
+    ]
+  },
+  "carried_over": {
+    "AI": "2027-01-01"
+  }
+}
